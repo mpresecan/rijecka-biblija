@@ -1,0 +1,3273 @@
+{
+  "totals": {
+    "books": 66,
+    "chapters": 1188,
+    "verses": 31073,
+    "verses_kjv": 31102,
+    "superscriptions": 116
+  },
+  "repairs": [
+    {
+      "kind": "stray_asterisk",
+      "ref": "GEN 1:30",
+      "detail": "i* ž -> iž"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "GEN 4:1",
+      "detail": "drop-cap letter missing; KJV opens 'And'"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "GEN 4:4",
+      "detail": "najugojeni- jeg -> najugojenijeg"
+    },
+    {
+      "kind": "ocr_digit_word",
+      "ref": "GEN 6:17",
+      "detail": "…1 evo, ja, ja… : '1' -> 'I'"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "GEN 7:1",
+      "detail": "drop-cap letter missing; KJV opens 'And'"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "GEN 8:1",
+      "detail": "drop-cap letter missing; KJV opens 'And'"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "GEN 9:1",
+      "detail": "drop-cap letter missing; KJV opens 'And'"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "GEN 10:30",
+      "detail": "obitavali- šte -> obitavalište"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "GEN 11:4",
+      "detail": "stekni- mo -> steknimo"
+    },
+    {
+      "kind": "garbled_verse_number",
+      "ref": "GEN 12:14",
+      "detail": "paragraph '141, doista, kada je Abram ušao u Egipat…' read as verse 14"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "GEN 13:15",
+      "detail": "verse 15 was embedded in verse 14: …jugu, i istoku, i zapadu; | 15 jer svu zemlju koju vidiš, teb…"
+    },
+    {
+      "kind": "ocr_digit_word",
+      "ref": "GEN 15:13",
+      "detail": "…1 reče On Abr… : '1' -> 'I'"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "GEN 16:16",
+      "detail": "verse 16 was embedded in verse 15: …la Hagara, nazva Jišmael. | 16 Abramu bijaše osamdeset i šest…"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "GEN 16:16",
+      "detail": "Jiš- maela -> Jišmaela"
+    },
+    {
+      "kind": "garbled_verse_number",
+      "ref": "GEN 17:7",
+      "detail": "paragraph '71 utvrdit ću svoj savez između sebe i t…' read as verse 7"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "GEN 17:20",
+      "detail": "verse 20 was embedded in verse 19: …vim sjemenom nakon njega. | 20 I za Jišmaela te uslišah. Evo,…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "GEN 18:26",
+      "detail": "verse 26 was embedded in verse 25: … zemlje postupiti pravo?” | 26 I reče GOSPODIN: “Ako u Sodomi…"
+    },
+    {
+      "kind": "garbled_verse_number",
+      "ref": "GEN 19:10",
+      "detail": "paragraph '0 No oni ljudi pružiše ruku, povukoše Lo…' read as verse 10"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "GEN 19:15",
+      "detail": "Usta- ni -> Ustani"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "GEN 20:2",
+      "detail": "Abi- melek -> Abimelek"
+    },
+    {
+      "kind": "garbled_verse_number",
+      "ref": "GEN 21:9",
+      "detail": "paragraph '91 opazi Sara da se sin Egipćanke Hagare…' read as verse 9"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "GEN 21:25",
+      "detail": "Abime- lekove -> Abimelekove"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "GEN 22:23",
+      "detail": "Abraha- movu -> Abrahamovu"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "GEN 22:24",
+      "detail": "prilež- nica -> priležnica"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "GEN 24:46",
+      "detail": "verse 46 was embedded in verse 45: … ‘Daj mi piti, molim te.’ | 46 I spusti ona hitro svoj vrč s …"
+    },
+    {
+      "kind": "manual_replace",
+      "ref": "GEN 24:67",
+      "detail": "OCR '1 ijze' for 'I uze' (KJV: and took Rebekah)"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "GEN 24:10",
+      "detail": "Nahoro- va -> Nahorova"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "GEN 24:15",
+      "detail": "Abraha- mova -> Abrahamova"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "GEN 24:30",
+      "detail": "sestri- nim -> sestrinim"
+    },
+    {
+      "kind": "ocr_digit_word",
+      "ref": "GEN 24:33",
+      "detail": "…ok ne ispričam 0 svome nalog… : '0' -> 'o'"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "GEN 24:59",
+      "detail": "Abra- hamova -> Abrahamova"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "GEN 25:20",
+      "detail": "Ara- ma -> Arama"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "GEN 26:10",
+      "detail": "verse 10 was embedded in verse 9: … Da ne poginem zbog nje.” | 10 Tada Abimelek reče: “Što si na…"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "GEN 26:5",
+      "detail": "zapovi- jedima -> zapovijedima"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "GEN 27:39",
+      "detail": "odoz- gor -> odozgor"
+    },
+    {
+      "kind": "garbled_verse_number",
+      "ref": "GEN 28:16",
+      "detail": "paragraph '161 probudi se Jakov od sna i reče: “Zai…' read as verse 16"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "GEN 29:26",
+      "detail": "prvo- rođene -> prvorođene"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "GEN 29:32",
+      "detail": "Ru- ben -> Ruben"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "GEN 30:15",
+      "detail": "verse 15 was embedded in verse 14: …d mandragora tvoga sina.” | 15 Ona joj odgovori: “Zar ti je m…"
+    },
+    {
+      "kind": "ocr_digit_word",
+      "ref": "GEN 30:12",
+      "detail": "…1 Zilpa, Lein… : '1' -> 'I'"
+    },
+    {
+      "kind": "garbled_verse_number",
+      "ref": "GEN 31:33",
+      "detail": "paragraph '331 uđe Laban u Jakovljev šator, i u Lei…' read as verse 33"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "GEN 33:12",
+      "detail": "verse 12 was embedded in verse 11: … I nagovori ga, i on uze. | 12 Zatim reče: “Pođimo na put; kr…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "GEN 35:5",
+      "detail": "verse 5 was embedded in verse 4: …t koji bijaše kod Šekema. | 5 I krenuše oni na put; a strah …"
+    },
+    {
+      "kind": "restored_verse_number",
+      "ref": "GEN 36:19",
+      "detail": "unnumbered paragraph taken as verse 19: To su sinovi Ezava, koji je Edom, i to su njihovi knezovi."
+    },
+    {
+      "kind": "restored_verse_number",
+      "ref": "GEN 36:20",
+      "detail": "unnumbered paragraph taken as verse 20: Ovo su sinovi Horijca Seira, koji su živjeli u toj zemlji: L"
+    },
+    {
+      "kind": "restored_verse_number",
+      "ref": "GEN 37:27",
+      "detail": "unnumbered paragraph taken as verse 27: Dođite, prodajmo ga Jišmaeleima i ne dižimo svoju ruku na nj"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "GEN 37:12",
+      "detail": "napasa- ti -> napasati"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "GEN 37:28",
+      "detail": "ođ- vedoše -> ođvedoše"
+    },
+    {
+      "kind": "restored_verse_number",
+      "ref": "GEN 39:11",
+      "detail": "unnumbered paragraph taken as verse 11: Nekako u to doba uđe Josip u kuću raditi svoj posao; i ne bi"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "GEN 39:1",
+      "detail": "farao- nov -> faraonov"
+    },
+    {
+      "kind": "number_kept_as_text",
+      "ref": "GEN 40:19",
+      "detail": "paragraph starting with '19' kept as continuation: 19 I bijaše trećega dana faraonov rođendan pa on priredi gozbu svim sv"
+    },
+    {
+      "kind": "manual_renumber",
+      "ref": "GEN 40:20",
+      "detail": "paragraph printed as 20 is KJV 40:21"
+    },
+    {
+      "kind": "manual_split",
+      "ref": "GEN 40:19",
+      "detail": "verse 20 was printed with the number 19 and merged into 19"
+    },
+    {
+      "kind": "garbled_verse_number",
+      "ref": "GEN 41:17",
+      "detail": "paragraph '171 reče faraon Josipu: “U svome snu, gl…' read as verse 17"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "GEN 43:29",
+      "detail": "Benjami- na -> Benjamina"
+    },
+    {
+      "kind": "ocr_slash_e",
+      "ref": "GEN 49:32",
+      "detail": "' /e' -> ' je'"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "EXO 1:17",
+      "detail": "boja- hu -> bojahu"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "EXO 2:1",
+      "detail": "drop-cap letter missing; KJV opens 'And'"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "EXO 3:20",
+      "detail": "verse 20 was embedded in verse 19: …, pa ni pod moćnom rukom. | 20 A ja ću pružiti svoju ruku i u…"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "EXO 4:1",
+      "detail": "drop-cap letter missing; KJV opens 'And'"
+    },
+    {
+      "kind": "restored_verse_number",
+      "ref": "EXO 5:6",
+      "detail": "unnumbered paragraph taken as verse 6: I zapovjedi faraon istoga dana nadglednicima nad narodom, i "
+    },
+    {
+      "kind": "restored_verse_number",
+      "ref": "EXO 5:7",
+      "detail": "unnumbered paragraph taken as verse 7: “Nemojte više kao do sada davati narodu slamu za izradu opek"
+    },
+    {
+      "kind": "restored_verse_number",
+      "ref": "EXO 5:10",
+      "detail": "unnumbered paragraph taken as verse 10: I iziđoše nadglednici naroda i njihovi upravitelji te rekoše"
+    },
+    {
+      "kind": "restored_verse_number",
+      "ref": "EXO 5:15",
+      "detail": "unnumbered paragraph taken as verse 15: Tada upravitelji djece Izraelove dođoše i zavapiše faraonu g"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "EXO 5:1",
+      "detail": "drop-cap letter missing; KJV opens 'And'"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "EXO 6:1",
+      "detail": "drop-cap letter missing; KJV opens 'Then'"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "EXO 7:1",
+      "detail": "drop-cap letter missing; KJV opens 'And'"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "EXO 8:1",
+      "detail": "drop-cap letter missing; KJV opens 'And'"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "EXO 9:9",
+      "detail": "otekli- ne -> otekline"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "EXO 9:14",
+      "detail": "tvo- je -> tvoje"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "EXO 9:26",
+      "detail": "gošen- skom -> gošenskom"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "EXO 9:27",
+      "detail": "Mojsi- ja -> Mojsija"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "EXO 10:1",
+      "detail": "otvrd- nuo -> otvrdnuo"
+    },
+    {
+      "kind": "garbled_verse_number",
+      "ref": "EXO 12:14",
+      "detail": "paragraph '141 neka vam taj dan bude za spomen i sl…' read as verse 14"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "EXO 12:16",
+      "detail": "verse 16 was embedded in verse 15: … se istrijebi iz Izraela. | 16 I neka prvoga dana bude sveti …"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "EXO 12:17",
+      "detail": "verse 17 was embedded in verse 16: … jedino to možete raditi. | 17 I obdržavajte blagdan beskvasn…"
+    },
+    {
+      "kind": "restored_verse_number",
+      "ref": "EXO 15:22",
+      "detail": "unnumbered paragraph taken as verse 22: Tako Mojsije povede Izraela od Crvenog mora pa zađoše u pust"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "EXO 16:30",
+      "detail": "verse 30 was embedded in verse 29: …i iz svoga prebivališta.” | 30 Tako je sedmoga dana narod poč…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "EXO 16:36",
+      "detail": "verse 36 was embedded in verse 35: …granica kanaanske zemlje. | 36 A omer je deseti dio efe.…"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "EXO 16:22",
+      "detail": "ome- ra -> omera"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "EXO 22:13",
+      "detail": "verse 13 was embedded in verse 12: …ka to nadoknadi vlasniku. | 13 Ako bude raz- derano u komade,…"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "EXO 22:13",
+      "detail": "raz- derano -> razderano"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "EXO 23:15",
+      "detail": "abi- bu -> abibu"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "EXO 25:5",
+      "detail": "ja- zavaca -> jazavaca"
+    },
+    {
+      "kind": "ocr_digit_word",
+      "ref": "EXO 26:33",
+      "detail": "…objesi zavjesu 0 kopče, da m… : '0' -> 'o'"
+    },
+    {
+      "kind": "garbled_verse_number",
+      "ref": "EXO 28:37",
+      "detail": "paragraph '371 poveži je modrom vrpcom, tako da ona…' read as verse 37"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "EXO 28:40",
+      "detail": "ha- lje -> halje"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "EXO 29:28",
+      "detail": "verse 28 was embedded in verse 27: …što je za njegove sinove. | 28 I neka to bude Aronovo i njego…"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "EXO 29:41",
+      "detail": "prinese- nu -> prinesenu"
+    },
+    {
+      "kind": "garbled_verse_number",
+      "ref": "EXO 32:31",
+      "detail": "paragraph '311 vrati se Mojsije GOSPODINU i reče: “…' read as verse 31"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "EXO 33:1",
+      "detail": "za- kleh -> zakleh"
+    },
+    {
+      "kind": "garbled_verse_number",
+      "ref": "EXO 34:27",
+      "detail": "paragraph '271 reče GOSPODIN Mojsiju: “Zapiši te ri…' read as verse 27"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "EXO 34:1",
+      "detail": "drop-cap letter missing; KJV opens 'And'"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "EXO 34:7",
+      "detail": "odriješu- je -> odriješuje"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "EXO 34:20",
+      "detail": "magariči- na -> magaričina"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "EXO 34:29",
+      "detail": "zasvije- tlila -> zasvijetlila"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "EXO 38:6",
+      "detail": "verse 6 was embedded in verse 5: …da budu ležištem motkama. | 6 I načini motke od bagremova dr…"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "EXO 38:25",
+      "detail": "sedam- sto -> sedamsto"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "EXO 39:38",
+      "detail": "miomi- risni -> miomirisni"
+    },
+    {
+      "kind": "restored_verse_number",
+      "ref": "EXO 40:1",
+      "detail": "unnumbered paragraph taken as verse 1: I prozbori GOSPODIN Mojsiju, rekavši:"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "LEV 2:14",
+      "detail": "prine- si -> prinesi"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "LEV 4:1",
+      "detail": "drop-cap letter missing; KJV opens 'And'"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "LEV 6:26",
+      "detail": "verse 26 was embedded in verse 25: …jenica: to je najsvetije. | 26 Neka je jede svećenik koji je …"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "LEV 6:1",
+      "detail": "drop-cap letter missing; KJV opens 'And'"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "LEV 8:25",
+      "detail": "verse 25 was embedded in verse 24: …vlju uokolo po žrtveniku. | 25 I uze on loj, i tusti rep, i s…"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "LEV 8:1",
+      "detail": "drop-cap letter missing; KJV opens 'And'"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "LEV 8:8",
+      "detail": "umet- ne -> umetne"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "LEV 8:10",
+      "detail": "po- maza -> pomaza"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "LEV 8:14",
+      "detail": "polo- žiše -> položiše"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "LEV 9:1",
+      "detail": "drop-cap letter missing; KJV opens 'And'"
+    },
+    {
+      "kind": "garbled_verse_number",
+      "ref": "LEV 11:7",
+      "detail": "paragraph '71 svinju, premda razdvaja kopito, i raz…' read as verse 7"
+    },
+    {
+      "kind": "number_kept_as_text",
+      "ref": "LEV 11:25",
+      "detail": "paragraph starting with '271' kept as continuation: 271 koje god hodaju na šapama, između svih vrsta četveronožnih životin"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "LEV 11:26",
+      "detail": "verse 26 was embedded in verse 25: … i bude nečist do večeri. | 26 Strvine svake životinje koja r…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "LEV 11:27",
+      "detail": "verse 27 was embedded in verse 26: …e dotakne, bit će nečist. | 27 I koje god hodaju na šapama, i…"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "LEV 11:1",
+      "detail": "drop-cap 'I' printed lowercase"
+    },
+    {
+      "kind": "restored_verse_number",
+      "ref": "LEV 12:1",
+      "detail": "unnumbered paragraph taken as verse 1: I prozbori GOSPODIN Mojsiju govoreći:"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "LEV 12:2",
+      "detail": "Iz- raelovoj -> Izraelovoj"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "LEV 13:1",
+      "detail": "Mojsi- ju -> Mojsiju"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "LEV 13:10",
+      "detail": "izbi- jeli -> izbijeli"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "LEV 13:48",
+      "detail": "pot- ki -> potki"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "LEV 14:34",
+      "detail": "verse 34 was embedded in verse 33: …Mojsiju i Aronu govoreći: | 34 “Kada dođete u zemlju Kanaan, …"
+    },
+    {
+      "kind": "garbled_verse_number",
+      "ref": "LEV 16:12",
+      "detail": "paragraph '121 neka sa žrtvenika ispred GOSPODINA u…' read as verse 12"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "LEV 16:1",
+      "detail": "Aro- novih -> Aronovih"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "LEV 16:5",
+      "detail": "Izra- elove -> Izraelove"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "LEV 16:10",
+      "detail": "jar- ca -> jarca"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "LEV 18:3",
+      "detail": "kanaan- skoj -> kanaanskoj"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "LEV 20:2",
+      "detail": "Izra- elove -> Izraelove"
+    },
+    {
+      "kind": "manual_replace",
+      "ref": "LEV 21:12",
+      "detail": "stray '/' at verse start removed (a leading 'I' may have been lost; KJV: Neither shall he go out)"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "LEV 23:13",
+      "detail": "lje- vanica -> ljevanica"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "LEV 23:24",
+      "detail": "tru- bljenja -> trubljenja"
+    },
+    {
+      "kind": "restored_verse_number",
+      "ref": "LEV 24:10",
+      "detail": "unnumbered paragraph taken as verse 10: A sin neke Izraelke, kome otac bijaše Egipćanin, iziđe među "
+    },
+    {
+      "kind": "restored_verse_number",
+      "ref": "LEV 26:15",
+      "detail": "unnumbered paragraph taken as verse 15: i ako budete prezirali moje propise ili ako vašoj duši omrzn"
+    },
+    {
+      "kind": "restored_verse_number",
+      "ref": "LEV 26:16",
+      "detail": "unnumbered paragraph taken as verse 16: ja ću vam učiniti ovo: prepustit ću vas stravi, sušici i gro"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "LEV 27:1",
+      "detail": "drop-cap 'I' printed lowercase"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "LEV 27:10",
+      "detail": "pre- inačuje -> preinačuje"
+    },
+    {
+      "kind": "manual_replace",
+      "ref": "NUM 1:9",
+      "detail": "OCR '0d' for 'Od'"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "NUM 2:1",
+      "detail": "drop-cap letter missing; KJV opens 'And'"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "NUM 3:41",
+      "detail": "prve- naca -> prvenaca"
+    },
+    {
+      "kind": "restored_verse_number",
+      "ref": "NUM 4:44",
+      "detail": "unnumbered paragraph taken as verse 44: dakle onih od njih koji su prebrojeni po svojim obiteljima, "
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "NUM 4:1",
+      "detail": "drop-cap letter missing; KJV opens 'And'"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "NUM 5:1",
+      "detail": "drop-cap letter missing; KJV opens 'And'"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "NUM 7:7",
+      "detail": "Geršo- novim -> Geršonovim"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "NUM 7:84",
+      "detail": "Izra- elovih -> Izraelovih"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "NUM 8:1",
+      "detail": "drop-cap letter missing; KJV opens 'And'"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "NUM 9:1",
+      "detail": "drop-cap letter missing; KJV opens 'And'"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "NUM 13:23",
+      "detail": "mogra- nja -> mogranja"
+    },
+    {
+      "kind": "restored_verse_number",
+      "ref": "NUM 14:11",
+      "detail": "unnumbered paragraph taken as verse 11: I reče GOSPODIN Mojsiju: “Dokle će me ovaj narod izazivati? "
+    },
+    {
+      "kind": "restored_verse_number",
+      "ref": "NUM 15:9",
+      "detail": "unnumbered paragraph taken as verse 9: neka se tada privede junca zajedno s jestivim prinosom od tr"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "NUM 15:20",
+      "detail": "podi- zanim -> podizanim"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "NUM 15:22",
+      "detail": "obdrži- te -> obdržite"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "NUM 16:24",
+      "detail": "Da- tana -> Datana"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "NUM 19:1",
+      "detail": "drop-cap 'I' misread as 'l'"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "NUM 20:16",
+      "detail": "Ka- dešu -> Kadešu"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "NUM 20:28",
+      "detail": "Elea- zar -> Eleazar"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "NUM 21:3",
+      "detail": "uni- štiše -> uništiše"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "NUM 21:24",
+      "detail": "zapo- sjedne -> zaposjedne"
+    },
+    {
+      "kind": "restored_verse_number",
+      "ref": "NUM 25:6",
+      "detail": "unnumbered paragraph taken as verse 6: I gle, dođe jedan od djece Izraelove i dovede k svojoj braći"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "NUM 25:14",
+      "detail": "glavar- skoga -> glavarskoga"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "NUM 26:5",
+      "detail": "Pa- lua -> Palua"
+    },
+    {
+      "kind": "ocr_slash_e",
+      "ref": "NUM 26:39",
+      "detail": "' /e' -> ' je'"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "NUM 27:18",
+      "detail": "Nu- nova -> Nunova"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "NUM 28:8",
+      "detail": "ljeva- nicu -> ljevanicu"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "NUM 28:14",
+      "detail": "ljeva- nice -> ljevanice"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "NUM 28:24",
+      "detail": "pri- nesene -> prinesene"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "NUM 29:8",
+      "detail": "ugo- dan -> ugodan"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "NUM 32:2",
+      "detail": "proz- boriše -> prozboriše"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "NUM 32:33",
+      "detail": "Gado- voj -> Gadovoj"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "NUM 33:18",
+      "detail": "Ha- zerota -> Hazerota"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "DEU 3:1",
+      "detail": "uzađo- smo -> uzađosmo"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "DEU 3:2",
+      "detail": "Hešbo- nu -> Hešbonu"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "DEU 3:5",
+      "detail": "neogra- đenih -> neograđenih"
+    },
+    {
+      "kind": "restored_verse_number",
+      "ref": "DEU 4:15",
+      "detail": "unnumbered paragraph taken as verse 15: Stoga dobro pazite na sebe, jer niste vidjeli nikakvu prilik"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "DEU 4:37",
+      "detail": "tvo- je -> tvoje"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "DEU 5:1",
+      "detail": "drop-cap letter missing; KJV opens 'And'"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "DEU 5:23",
+      "detail": "plam- tjelo -> plamtjelo"
+    },
+    {
+      "kind": "number_kept_as_text",
+      "ref": "DEU 7:2",
+      "detail": "paragraph starting with '2' kept as continuation: 2 sasvim ih uništi; nemoj sklapati savez s njima niti im iskazivati mi"
+    },
+    {
+      "kind": "restored_verse_number",
+      "ref": "DEU 7:17",
+      "detail": "unnumbered paragraph taken as verse 17: Ako u svome srcu kažeš: ‘Ti su narodi brojniji od mene; kako"
+    },
+    {
+      "kind": "manual_replace",
+      "ref": "DEU 7:2",
+      "detail": "OCR '2' for 'i' (KJV: smite them, and utterly destroy them)"
+    },
+    {
+      "kind": "ocr_slash_e",
+      "ref": "DEU 8:9",
+      "detail": "' /e' -> ' je'"
+    },
+    {
+      "kind": "restored_verse_number",
+      "ref": "DEU 15:12",
+      "detail": "unnumbered paragraph taken as verse 12: “I ako ti bude prodan brat tvoj, Hebrej, ili Hebrejka, i slu"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "DEU 16:3",
+      "detail": "neu- kvasani -> neukvasani"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "DEU 16:4",
+      "detail": "tvo- me -> tvome"
+    },
+    {
+      "kind": "restored_verse_number",
+      "ref": "DEU 20:10",
+      "detail": "unnumbered paragraph taken as verse 10: “Kada se približiš nekom gradu da udariš na nj, tada mu obja"
+    },
+    {
+      "kind": "restored_verse_number",
+      "ref": "DEU 22:5",
+      "detail": "unnumbered paragraph taken as verse 5: “Žena neka ne nosi ono što pripada muškarcu, a muškarac neka"
+    },
+    {
+      "kind": "restored_verse_number",
+      "ref": "DEU 22:13",
+      "detail": "unnumbered paragraph taken as verse 13: “Ako tko uzme ženu i uđe k njoj, ali je zamrzi,"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "DEU 22:24",
+      "detail": "izve- dite -> izvedite"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "DEU 23:18",
+      "detail": "bludni- činu -> bludničinu"
+    },
+    {
+      "kind": "ocr_digit_word",
+      "ref": "DEU 27:24",
+      "detail": "…ga bližnjega.’ 1 neka sav na… : '1' -> 'I'"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "DEU 28:34",
+      "detail": "verse 34 was embedded in verse 33: … samo ugnjetavan i gažen: | 34 tako da ćeš poludjeti zbog pri…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "DEU 28:61",
+      "detail": "verse 61 was embedded in verse 60: … one će prionuti uz tebe. | 61 I svaku bolest i svaku pošast …"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "DEU 28:56",
+      "detail": "tan- koćutnosti -> tankoćutnosti"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "DEU 29:8",
+      "detail": "verse 8 was embedded in verse 7: …na nas pa smo ih potukli: | 8 zauzeli smo njihovu zemlju i d…"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "DEU 29:10",
+      "detail": "Izra- elovim -> Izraelovim"
+    },
+    {
+      "kind": "restored_verse_number",
+      "ref": "DEU 31:6",
+      "detail": "unnumbered paragraph taken as verse 6: Budite jaki i odvažni, ne bojte se niti ih se plašite: jer j"
+    },
+    {
+      "kind": "restored_verse_number",
+      "ref": "DEU 31:24",
+      "detail": "unnumbered paragraph taken as verse 24: A kada je Mojsije završio s pisanjem riječi ovoga zakona u k"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "DEU 32:19",
+      "detail": "pre- zre -> prezre"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "DEU 32:24",
+      "detail": "prož- dirat -> proždirat"
+    },
+    {
+      "kind": "restored_verse_number",
+      "ref": "DEU 33:22",
+      "detail": "unnumbered paragraph taken as verse 22: A o Danu reče: “Dan je lavlje mladunče: on će od Bašana skoč"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "DEU 33:23",
+      "detail": "Nafta- li -> Naftali"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "JOS 3:1",
+      "detail": "drop-cap letter missing; KJV opens 'And'"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "JOS 6:24",
+      "detail": "stavi- še -> staviše"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "JOS 7:9",
+      "detail": "verse 9 was embedded in verse 8: …ed svojim neprijateljima! | 9 Jer čut će za to Kanaanci i sv…"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "JOS 8:3",
+      "detail": "ot- posla -> otposla"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "JOS 10:4",
+      "detail": "pomo- zite -> pomozite"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "JOS 10:5",
+      "detail": "za- ratiše -> zaratiše"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "JOS 10:11",
+      "detail": "Horo- na -> Horona"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "JOS 10:41",
+      "detail": "Ka- deš -> Kadeš"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "JOS 11:6",
+      "detail": "verse 6 was embedded in verse 5: …a se bore protiv Izraela. | 6 I reče GOSPODIN Jošui: “Nemoj …"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "JOS 11:22",
+      "detail": "Anako- vaca -> Anakovaca"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "JOS 12:15",
+      "detail": "Adula- ma -> Adulama"
+    },
+    {
+      "kind": "garbled_verse_number",
+      "ref": "JOS 13:17",
+      "detail": "paragraph '15 Hešbon i svi njegovi gradovi koji su …' read as verse 17"
+    },
+    {
+      "kind": "manual_split",
+      "ref": "JOS 13:4",
+      "detail": "verse number 5 misread as 's'"
+    },
+    {
+      "kind": "manual_split",
+      "ref": "JOS 13:25",
+      "detail": "verse 26 line lost its number"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "JOS 13:2",
+      "detail": "Filiste- jaca -> Filistejaca"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "JOS 14:1",
+      "detail": "Izra- elove -> Izraelove"
+    },
+    {
+      "kind": "restored_verse_number",
+      "ref": "JOS 15:13",
+      "detail": "unnumbered paragraph taken as verse 13: A Kalebu, sinu Jefuneovu, dao je dio među djecom Judinom, pr"
+    },
+    {
+      "kind": "manual_renumber",
+      "ref": "JOS 15:20",
+      "detail": "paragraph printed as 20 is KJV 15:21"
+    },
+    {
+      "kind": "manual_split",
+      "ref": "JOS 15:19",
+      "detail": "verse 20 merged into 19 without a number"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "JOS 15:1",
+      "detail": "Ju- dine -> Judine"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "JOS 17:17",
+      "detail": "Josipo- vu -> Josipovu"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "JOS 18:26",
+      "detail": "verse 26 was embedded in verse 25: …Gibeon, i Rama, i Beerot, | 26 i Mispa, i Kefira, i Mosa,…"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "JOS 20:2",
+      "detail": "gra- dove -> gradove"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "JOS 20:7",
+      "detail": "Efra- jimovoj -> Efrajimovoj"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "JOS 21:39",
+      "detail": "Ja- zer -> Jazer"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "JOS 21:41",
+      "detail": "Izra- elove -> Izraelove"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "JOS 22:6",
+      "detail": "vra- tiše -> vratiše"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "JOS 22:32",
+      "detail": "donije- še -> doniješe"
+    },
+    {
+      "kind": "restored_verse_number",
+      "ref": "JOS 23:5",
+      "detail": "unnumbered paragraph taken as verse 5: I razagnat će ih GOSPODIN, Bog vaš, pred vama, i protjerati "
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "JDG 1:10",
+      "detail": "Ahima- na -> Ahimana"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "JDG 1:28",
+      "detail": "Kanaan- cima -> Kanaancima"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "JDG 2:1",
+      "detail": "drop-cap letter missing; KJV opens 'And'"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "JDG 2:4",
+      "detail": "Izraelo- voj -> Izraelovoj"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "JDG 2:7",
+      "detail": "nadživje- le -> nadživjele"
+    },
+    {
+      "kind": "garbled_verse_number",
+      "ref": "JDG 4:12",
+      "detail": "paragraph '121 dojaviše Siseri da je Barak, sin Abi…' read as verse 12"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "JDG 4:2",
+      "detail": "Haro- šetu -> Harošetu"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "JDG 4:11",
+      "detail": "Saana- im -> Saanaim"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "JDG 5:31",
+      "detail": "poči- nu -> počinu"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "JDG 6:1",
+      "detail": "drop-cap letter missing; KJV opens 'And'"
+    },
+    {
+      "kind": "garbled_verse_number",
+      "ref": "JDG 7:21",
+      "detail": "paragraph '211 stajahu svaki na svome mjestu uokolo…' read as verse 21"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "JDG 8:1",
+      "detail": "drop-cap letter missing; KJV opens 'And'"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "JDG 8:7",
+      "detail": "raz- derati -> razderati"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "JDG 8:18",
+      "detail": "odgovori- še -> odgovoriše"
+    },
+    {
+      "kind": "ocr_digit_word",
+      "ref": "JDG 8:20",
+      "detail": "…1 reče on svo… : '1' -> 'I'"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "JDG 9:3",
+      "detail": "verse 3 was embedded in verse 2: …a vaša kost i vaše meso.’ | 3 ”I govorahu braća njegove majk…"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "JDG 9:1",
+      "detail": "drop-cap letter missing; KJV opens 'And'"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "JDG 13:25",
+      "detail": "verse 25 was embedded in verse 24: …ODIN ga je blagoslivljao. | 25 Duh Gospodinov ga je ponekad z…"
+    },
+    {
+      "kind": "manual_split",
+      "ref": "JDG 14:7",
+      "detail": "verse number 8 misread as 'K'"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "JDG 14:5",
+      "detail": "tim- njanskih -> timnjanskih"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "JDG 17:1",
+      "detail": "drop-cap 'I' printed lowercase"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "JDG 18:15",
+      "detail": "verse 15 was embedded in verse 14: …slite što vam je činiti.” | 15 Oni okrenuše onamo i dođoše do…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "RUT 1:13",
+      "detail": "verse 13 was embedded in verse 12: …la muža, i rodila sinove, | 13 biste li vi čekale na njih da …"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "RUT 1:15",
+      "detail": "šurjaki- nja -> šurjakinja"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "RUT 3:1",
+      "detail": "Nao- mi -> Naomi"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "1SA 1:3",
+      "detail": "Pin- has -> Pinhas"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "1SA 2:1",
+      "detail": "drop-cap letter missing; KJV opens 'And'"
+    },
+    {
+      "kind": "ocr_digit_word",
+      "ref": "1SA 2:36",
+      "detail": "… srebrn novčić 1 mrvu kruha … : '1' -> 'i'"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "1SA 3:1",
+      "detail": "drop-cap letter missing; KJV opens 'And'"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "1SA 4:1",
+      "detail": "drop-cap letter missing; KJV opens 'And'"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "1SA 5:1",
+      "detail": "drop-cap letter missing; KJV opens 'And'"
+    },
+    {
+      "kind": "garbled_verse_number",
+      "ref": "1SA 6:10",
+      "detail": "paragraph '101 učiniše ljudi tako: uzeše dvije krav…' read as verse 10"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "1SA 6:1",
+      "detail": "drop-cap letter missing; KJV opens 'And'"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "1SA 7:1",
+      "detail": "drop-cap letter missing; KJV opens 'And'"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "1SA 8:18",
+      "detail": "verse 18 was embedded in verse 17: …vaca i bit ćete mu sluge. | 18 I vapit ćete jednoga dana zbog…"
+    },
+    {
+      "kind": "garbled_verse_number",
+      "ref": "1SA 10:23",
+      "detail": "paragraph '231 potrčaše i dovedoše ga odande; a kad…' read as verse 23"
+    },
+    {
+      "kind": "garbled_verse_number",
+      "ref": "1SA 14:11",
+      "detail": "paragraph '111 pokazaše se obojica filistejskoj pos…' read as verse 11"
+    },
+    {
+      "kind": "garbled_verse_number",
+      "ref": "1SA 14:20",
+      "detail": "paragraph '201 okupiše se Šaul i sav narod koji bij…' read as verse 20"
+    },
+    {
+      "kind": "garbled_verse_number",
+      "ref": "1SA 14:42",
+      "detail": "paragraph '421 reče Šaul: “Bacite ždrijeb između me…' read as verse 42"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "1SA 14:8",
+      "detail": "verse 8 was embedded in verse 7: …m s tobom po tvome srcu.” | 8 Tada Jonatan reče: “Evo, prije…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "1SA 14:44",
+      "detail": "verse 44 was embedded in verse 43: …, i gle, moram umrijeti.” | 44 Šaul odgovori: “Bog neka tako …"
+    },
+    {
+      "kind": "garbled_verse_number",
+      "ref": "1SA 21:2",
+      "detail": "paragraph '21 reče David svećeniku Ahimeleku: “Nalo…' read as verse 2"
+    },
+    {
+      "kind": "manual_split",
+      "ref": "1SA 24:14",
+      "detail": "verse 15 merged into 14 without a number"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "1SA 26:11",
+      "detail": "verse 11 was embedded in verse 10: …će sići u boj i poginuti. | 11 Ne dao Gospodin da ja pružim s…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "1SA 26:22",
+      "detail": "verse 22 was embedded in verse 21: … i preko mjere griješio.” | 22 I odgovori David i reče: “Evo …"
+    },
+    {
+      "kind": "manual_replace",
+      "ref": "1SA 29:1",
+      "detail": "OCR '°' for 'o'"
+    },
+    {
+      "kind": "manual_split",
+      "ref": "1SA 30:14",
+      "detail": "verse 15 merged into 14 without a number"
+    },
+    {
+      "kind": "garbled_verse_number",
+      "ref": "2SA 2:18",
+      "detail": "paragraph '181 bijahu ondje tri Serujina sina: Joab…' read as verse 18"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "2SA 3:28",
+      "detail": "verse 28 was embedded in verse 27: …krvi svoga brata Asahela. | 28 Kasnije, kada je čuo za to, Da…"
+    },
+    {
+      "kind": "restored_verse_number",
+      "ref": "2SA 5:4",
+      "detail": "unnumbered paragraph taken as verse 4: Davidu bijaše trideset godina kada je počeo vladati i vladao"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "2SA 8:1",
+      "detail": "drop-cap letter missing; KJV opens 'And'"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "2SA 9:1",
+      "detail": "drop-cap letter missing; KJV opens 'And'"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "2SA 13:39",
+      "detail": "verse 39 was embedded in verse 38: …a i bio ondje tri godine. | 39 A kralju Davidu je čeznula duš…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "2SA 14:29",
+      "detail": "verse 29 was embedded in verse 28: …o ne vidje kraljevo lice. | 29 Stoga Abšalom posla po Joaba d…"
+    },
+    {
+      "kind": "garbled_verse_number",
+      "ref": "2SA 19:31",
+      "detail": "paragraph '311 Barzilaj Gileađanin se spusti od Rog…' read as verse 31"
+    },
+    {
+      "kind": "garbled_verse_number",
+      "ref": "2SA 21:4",
+      "detail": "paragraph '41 rekoše mu Gibeonci: “Ne želimo ni sre…' read as verse 4"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "2SA 23:39",
+      "detail": "verse 39 was embedded in verse 38: …Jitrijac; Gareb Jitrijac; | 39 Urija Hetit: u svemu trideset …"
+    },
+    {
+      "kind": "garbled_verse_number",
+      "ref": "2SA 24:18",
+      "detail": "paragraph '181 dođe toga dana Gad k Davidu te mu re…' read as verse 18"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "1KI 2:7",
+      "detail": "Gile- ađanina -> Gileađanina"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "1KI 3:1",
+      "detail": "drop-cap letter missing; KJV opens 'And'"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "1KI 5:1",
+      "detail": "drop-cap letter missing; KJV opens 'And'"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "1KI 6:21",
+      "detail": "verse 21 was embedded in verse 20: …ik, koji bijaše od cedra. | 21 Tako je Salomon iznutra obloži…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "1KI 7:36",
+      "detail": "verse 36 was embedded in verse 35: … bijahu u jednome dijelu. | 36 Jer je na pločama izbočina, ka…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "1KI 8:42",
+      "detail": "verse 42 was embedded in verse 41: …a stigao iz daleke zemlje | 42 (jer će oni čuti za tvoje veli…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "1KI 10:16",
+      "detail": "verse 16 was embedded in verse 15: … i od upravitelja zemlje. | 16 I načini kralj Salomon dvije s…"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "1KI 19:1",
+      "detail": "drop-cap 'I' misread as 'l'"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "1KI 21:18",
+      "detail": "verse 18 was embedded in verse 17: … Iliji Tišbijcu, rekavši: | 18 “Ustani, siđi u susret Ahabu, …"
+    },
+    {
+      "kind": "garbled_verse_number",
+      "ref": "1KI 22:3",
+      "detail": "paragraph '31 reče izraelski kralj svojim slugama: …' read as verse 3"
+    },
+    {
+      "kind": "ocr_digit_word",
+      "ref": "1KI 22:36",
+      "detail": "…0 zalasku sun… : '0' -> 'O'"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "2KI 2:11",
+      "detail": "raz- dvojiše -> razdvojiše"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "2KI 2:18",
+      "detail": "vrati- še -> vratiše"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "2KI 3:24",
+      "detail": "verse 24 was embedded in verse 23: …a sada na plijen, Moabe!” | 24 A kada su došli do Izraelova t…"
+    },
+    {
+      "kind": "manual_replace",
+      "ref": "2KI 5:15",
+      "detail": "OCR '/' for 'z' (KJV: now I know)"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "2KI 6:10",
+      "detail": "verse 10 was embedded in verse 9: …r su tamo sišli Sirijci.” | 10 I posla kralj izraelski na mje…"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "2KI 6:1",
+      "detail": "drop-cap letter missing; KJV opens 'And'"
+    },
+    {
+      "kind": "garbled_verse_number",
+      "ref": "2KI 9:30",
+      "detail": "paragraph '3° Kada je Jehu stigao u Jizreel, Izebel…' read as verse 30"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "2KI 9:1",
+      "detail": "drop-cap letter missing; KJV opens 'And'"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "2KI 10:17",
+      "detail": "verse 17 was embedded in verse 16: … poveze na svojim kolima. | 17 A kada je došao u Samariju, st…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "2KI 13:16",
+      "detail": "verse 16 was embedded in verse 15: … I uze on luk i strijele. | 16 I reče on izraelskome kralju: …"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "2KI 14:24",
+      "detail": "verse 24 was embedded in verse 23: …četrdeset i jednu godinu. | 24 On je činio ono što je zlo u G…"
+    },
+    {
+      "kind": "manual_split",
+      "ref": "2KI 17:12",
+      "detail": "verse number 13 misread as ',:i'"
+    },
+    {
+      "kind": "manual_split",
+      "ref": "2KI 17:13",
+      "detail": "verse number 14 misread as 'L/|'"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "2KI 18:24",
+      "detail": "verse 24 was embedded in verse 23: …postaviti jahače na njih. | 24 Kako ćeš onda odvratiti lice j…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "2KI 19:34",
+      "detail": "verse 34 was embedded in verse 33: …će ući’, govori Gospodin. | 34 ‘Jer ću ja braniti ovaj grad d…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "1CH 1:51",
+      "detail": "verse 51 was embedded in verse 50: …tredova, kći Me-Zahabova. | 51 I umrije Hadad. A knezovi eđom…"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "1CH 1:33",
+      "detail": "Midi- janovi -> Midijanovi"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "1CH 3:18",
+      "detail": "verse 18 was embedded in verse 17: …ir, Šealtiel, njegov sin, | 18 i Malkiram, i Pedaja, i Senasa…"
+    },
+    {
+      "kind": "restored_verse_number",
+      "ref": "1CH 4:35",
+      "detail": "unnumbered paragraph taken as verse 35: i Joel, i Jehu, sin Jošibije, sina Serajina, sina Asielova,"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "1CH 5:4",
+      "detail": "verse 4 was embedded in verse 3: … i Falu, Hesron, i Karmi. | 4 Sinovi Joelovi: njegov sin Šem…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "1CH 6:36",
+      "detail": "verse 36 was embedded in verse 35: …Mahatova, sina Amasajeva, | 36 sina Elkanina, sina Joelova, s…"
+    },
+    {
+      "kind": "manual_split",
+      "ref": "1CH 6:14",
+      "detail": "verse 15 merged into 14 without a number"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "1CH 7:24",
+      "detail": "verse 24 was embedded in verse 23: … po zlu s njegovim domom. | 24 (Njegova kći bijaše Šeera, koj…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "1CH 12:10",
+      "detail": "verse 10 was embedded in verse 9: …rugi Obadja, treći Eliab, | 10 četvrti Mišmanah, peti Jeremij…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "1CH 21:8",
+      "detail": "verse 8 was embedded in verse 7: …; stoga on udari Izraela. | 8 I reče David Bogu: “Silno sam …"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "1CH 26:9",
+      "detail": "verse 9 was embedded in verse 8: …et i dvoje od Obed-Edoma. | 9 Mešelemja je imao sinove i bra…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "1CH 29:27",
+      "detail": "verse 27 was embedded in verse 26: …vladao nad svim Izraelom. | 27 Razdoblje tijekom kojega je vl…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "2CH 7:16",
+      "detail": "verse 16 was embedded in verse 15: …e iznosi na ovome mjestu. | 16 Jer sam sada izabrao i posveti…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "2CH 13:2",
+      "detail": "verse 2 was embedded in verse 1: …m je počeo vladati Abija. | 2 Vladao je tri godine u Jeruzal…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "2CH 17:14",
+      "detail": "verse 14 was embedded in verse 13: …aci, bijahu u Jeruzalemu. | 14 Ovo je njihov broj prema njiho…"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "2CH 17:1",
+      "detail": "drop-cap 'I' printed lowercase"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "2CH 28:8",
+      "detail": "verse 8 was embedded in verse 7: …ijaše sljedeći do kralja. | 8 Djeca Izraelova su odvela u su…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "2CH 28:21",
+      "detail": "verse 21 was embedded in verse 20: …olju, ali ga nije ojačao. | 21 Jer je Ahaz oteo dio blaga iz …"
+    },
+    {
+      "kind": "manual_replace",
+      "ref": "2CH 33:20",
+      "detail": "OCR '11' for 'u'"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "2CH 34:16",
+      "detail": "verse 16 was embedded in verse 15: …da Hilkija knjigu Šafanu. | 16 Šafan ponese knjigu kralju i i…"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "EZR 1:1",
+      "detail": "Jeremi- jinim -> Jeremijinim"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "EZR 2:10",
+      "detail": "verse 10 was embedded in verse 9: …sedam stotina i šezdeset; | 10 djece Banijeve, šest stotina č…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "EZR 8:3",
+      "detail": "verse 3 was embedded in verse 2: …d Davidovih sinova Hatuš; | 3 od Šekanijinih sinova, od sino…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "EZR 8:22",
+      "detail": "verse 22 was embedded in verse 21: …, i za svu svoju imovinu. | 22 Jer me bilo stid tražiti od kr…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "EZR 8:23",
+      "detail": "verse 23 was embedded in verse 22: … onih koji ga napuštaju.” | 23 Tako postismo i zaklinjasmo sv…"
+    },
+    {
+      "kind": "manual_replace",
+      "ref": "EZR 8:28",
+      "detail": "OCR '/c' for 'je'"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "EZR 10:4",
+      "detail": "verse 4 was embedded in verse 3: … bude učinjeno po Zakonu. | 4 Ustani, jer to spada na tebe; …"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "NEH 2:1",
+      "detail": "drop-cap letter missing; KJV opens 'And'"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "NEH 5:1",
+      "detail": "drop-cap letter missing; KJV opens 'And'"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "NEH 8:1",
+      "detail": "drop-cap letter missing; KJV opens 'And'"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "NEH 10:9",
+      "detail": "verse 9 was embedded in verse 8: …aja; ti bijahu svećenici. | 9 I Leviti: i Ješua, sin Azaniji…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "NEH 12:8",
+      "detail": "verse 8 was embedded in verse 7: …voj braći u dane Ješuine. | 8 Leviti: Ješua, Binuj, Kadmiel,…"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "EST 1:15",
+      "detail": "zapovi- jedi -> zapovijedi"
+    },
+    {
+      "kind": "ocr_digit_word",
+      "ref": "EST 4:7",
+      "detail": "…da mu Mordekaj 0 svemu što g… : '0' -> 'o'"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "JOB 1:7",
+      "detail": "amo- tamo -> amo-tamo"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "JOB 3:16",
+      "detail": "verse 16 was embedded in verse 15: … domove napunili srebrom. | 16 Ili, zašto nisam kao skriveno …"
+    },
+    {
+      "kind": "ocr_slash_e",
+      "ref": "JOB 6:7",
+      "detail": "' /e' -> ' je'"
+    },
+    {
+      "kind": "manual_split",
+      "ref": "JOB 8:14",
+      "detail": "verse 15 merged into 14 without a number"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "JOB 12:1",
+      "detail": "drop-cap letter missing; KJV opens 'And'"
+    },
+    {
+      "kind": "manual_replace",
+      "ref": "JOB 27:1",
+      "detail": "OCR 'usAj / poredbom' for 'usporedbom' (KJV: his parable)"
+    },
+    {
+      "kind": "restored_verse_number",
+      "ref": "JOB 30:16",
+      "detail": "unnumbered paragraph taken as verse 16: I sada se duša moja nada mnom razlijeva; zahvatili su me dan"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "JOB 36:28",
+      "detail": "verse 28 was embedded in verse 27: …m svojom kišu izlijevaju, | 28 kojom oblaci kaplju i obilato …"
+    },
+    {
+      "kind": "ocr_slash_e",
+      "ref": "JOB 36:5",
+      "detail": "'/e' -> ' je'"
+    },
+    {
+      "kind": "garbled_verse_number",
+      "ref": "JOB 38:14",
+      "detail": "paragraph '4 Preobličena je kao glina u pečat, a on…' read as verse 14"
+    },
+    {
+      "kind": "stray_symbol",
+      "ref": "PSA 31:18",
+      "detail": "' 11'"
+    },
+    {
+      "kind": "manual_move_to_title",
+      "ref": "PSA 72:1",
+      "detail": "psalm title was printed inside verse 1 (KJV: A Psalm for Solomon)"
+    },
+    {
+      "kind": "garbled_verse_number",
+      "ref": "PSA 73:11",
+      "detail": "paragraph '111 govore: “Kako bi Bog doznao?” i: “Im…' read as verse 11"
+    },
+    {
+      "kind": "manual_move_to_title",
+      "ref": "PSA 78:1",
+      "detail": "psalm title was printed inside verse 1 (KJV: Maschil of Asaph)"
+    },
+    {
+      "kind": "manual_split",
+      "ref": "PSA 80:14",
+      "detail": "verse 15 merged into 14 without a number"
+    },
+    {
+      "kind": "manual_replace",
+      "ref": "PSA 80:0",
+      "detail": "OCR quote marks '«…*' normalised to '“…”' as in Ps 60"
+    },
+    {
+      "kind": "stray_symbol",
+      "ref": "PSA 118:8",
+      "detail": "'# '"
+    },
+    {
+      "kind": "garbled_verse_number",
+      "ref": "PSA 119:101",
+      "detail": "paragraph '100 Od svakog zlog puta suspre-zah noge …' read as verse 101"
+    },
+    {
+      "kind": "ocr_slash_e",
+      "ref": "PSA 119:38",
+      "detail": "' /e' -> ' je'"
+    },
+    {
+      "kind": "ocr_digit_word",
+      "ref": "PSA 119:78",
+      "detail": "…ću razmišljati 0 tvojim odre… : '0' -> 'o'"
+    },
+    {
+      "kind": "ocr_bracket_j",
+      "ref": "PSA 141:8",
+      "detail": "'.]' -> 'j'"
+    },
+    {
+      "kind": "restored_verse_number",
+      "ref": "PRO 2:6",
+      "detail": "unnumbered paragraph taken as verse 6: Jer Gospodin daje mudrost; iz njegovih usta dolazi znanje i "
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "PRO 27:6",
+      "detail": "verse 6 was embedded in verse 5: …olji je od tajne ljubavi. | 6 Iskrene su rane od prijatelja,…"
+    },
+    {
+      "kind": "ocr_slash_e",
+      "ref": "PRO 28:6",
+      "detail": "' /e' -> ' je'"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "SNG 3:6",
+      "detail": "smir- nom -> smirnom"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "SNG 4:13",
+      "detail": "nar- dom -> nardom"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "SNG 5:1",
+      "detail": "balza- mom -> balzamom"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "SNG 8:1",
+      "detail": "drop-cap letter missing; KJV 'O that thou…'"
+    },
+    {
+      "kind": "restored_verse_number",
+      "ref": "ISA 1:7",
+      "detail": "unnumbered paragraph taken as verse 7: Zemlja vam je opustjela, gradovi su vam ognjem spaljeni: zem"
+    },
+    {
+      "kind": "ocr_slash_e",
+      "ref": "ISA 7:18",
+      "detail": "' /e' -> ' je'"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "ISA 9:21",
+      "detail": "verse 21 was embedded in verse 20: …sti meso vlastite mišice: | 21 Manaše Efrajima i Efrajim Mana…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "ISA 14:6",
+      "detail": "verse 6 was embedded in verse 5: …tap zlih i žezlo vladara. | 6 Progonjen je on koji je gnjevn…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "ISA 26:6",
+      "detail": "verse 6 was embedded in verse 5: …e, u prašinu ga svaljuje. | 6 Noge će ga gaziti, i to noge u…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "ISA 33:8",
+      "detail": "verse 8 was embedded in verse 7: …ci mira gorko će plakati. | 8 Ceste su opustjele, nestade pu…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "ISA 34:10",
+      "detail": "verse 10 was embedded in verse 9: …u postati gorućom smolom. | 10 Neće se gasiti noću ni danju; …"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "ISA 37:24",
+      "detail": "verse 24 was embedded in verse 23: …? Protiv Sveca Izraelova. | 24 Po svojim glasnicima si pogrđi…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "ISA 37:32",
+      "detail": "verse 32 was embedded in verse 31: …i donositi plod u visinu. | 32 Jer iz Jeruzalema će izići ost…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "ISA 40:8",
+      "detail": "verse 8 was embedded in verse 7: …o. Zaista je narod trava. | 8 Sahne trava, vene cvijet, ali …"
+    },
+    {
+      "kind": "ocr_digit_word",
+      "ref": "ISA 42:23",
+      "detail": "…lušati da čuje 0 vremenu koj… : '0' -> 'o'"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "ISA 49:19",
+      "detail": "verse 19 was embedded in verse 18: …ti kao što čini nevjesta. | 19 Jer će tvoje ruševine, i tvoja…"
+    },
+    {
+      "kind": "manual_split",
+      "ref": "ISA 52:4",
+      "detail": "verse number 5 misread as 's'"
+    },
+    {
+      "kind": "ocr_bracket_j",
+      "ref": "ISA 65:5",
+      "detail": "'.]' -> 'j'"
+    },
+    {
+      "kind": "restored_verse_number",
+      "ref": "JER 1:11",
+      "detail": "unnumbered paragraph taken as verse 11: Nadalje mi dođe riječ GOSPODINOVA, rekavši: “Jeremijo, što v"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "JER 1:5",
+      "detail": "po- svetih -> posvetih"
+    },
+    {
+      "kind": "restored_verse_number",
+      "ref": "JER 2:15",
+      "detail": "unnumbered paragraph taken as verse 15: Mladi lavovi su nad njim rika-"
+    },
+    {
+      "kind": "join_hyphenated_lines",
+      "ref": "JER 2:15",
+      "detail": "… nad njim rika- + i urlali te nje…"
+    },
+    {
+      "kind": "manual_split",
+      "ref": "JER 2:36",
+      "detail": "verse 37 merged into 36 without a number"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "JER 2:1",
+      "detail": "drop-cap letter missing; KJV opens 'Moreover'"
+    },
+    {
+      "kind": "manual_replace",
+      "ref": "JER 2:15",
+      "detail": "a line break lost the syllable 'li' ('rika-' / 'i urlali'); KJV: roared upon him, and yelled"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "JER 2:15",
+      "detail": "pu- stoš -> pustoš"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "JER 2:34",
+      "detail": "siro- tih -> sirotih"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "JER 4:18",
+      "detail": "verse 18 was embedded in verse 17: …obunio”, govori GOSPODIN. | 18 “Put tvoj i tvoji postupci ti …"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "JER 4:25",
+      "detail": "verse 25 was embedded in verse 24: …, i sva se brda pomicahu. | 25 Pogledah, i gle, ne bijaše čov…"
+    },
+    {
+      "kind": "manual_split",
+      "ref": "JER 6:14",
+      "detail": "verse 15 merged into 14 without a number"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "JER 8:5",
+      "detail": "verse 5 was embedded in verse 4: …odvratiti, i ne vratiti?’ | 5 Zašto onda taj odmetnuti jeruz…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "JER 8:15",
+      "detail": "verse 15 was embedded in verse 14: …iješili protiv Gospodina. | 15 Očekivali smo mir, ali nikakvo…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "JER 9:7",
+      "detail": "verse 7 was embedded in verse 6: …i mene”, govori GOSPODIN. | 7 Stoga ovako govori GOSPODIN na…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "JER 15:11",
+      "detail": "verse 11 was embedded in verse 10: … svaki od njih proklinje. | 11 Gospodin reče: “Zaista će biti…"
+    },
+    {
+      "kind": "manual_replace",
+      "ref": "JER 16:1",
+      "detail": "OCR 'GOSPODINO1U VA' for 'GOSPODINOVA'"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "JER 17:15",
+      "detail": "verse 15 was embedded in verse 14: …en: jer ti si hvala moja. | 15 Evo, govore mi: “Gdje je riječ…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "JER 17:20",
+      "detail": "verse 20 was embedded in verse 19: …a sva vrata jeruzalemska; | 20 i reci im: ‘Čujte riječ Gospod…"
+    },
+    {
+      "kind": "ocr_digit_word",
+      "ref": "JER 19:3",
+      "detail": "…na ovo mjesto, 0 kojemu će s… : '0' -> 'o'"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "JER 25:21",
+      "detail": "verse 21 was embedded in verse 20: … Ekron, i ostatak Ašdoda; | 21 Edom, i Moab, i djecu Amonovu;…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "JER 27:2",
+      "detail": "verse 2 was embedded in verse 1: …i od GOSPODINA ova riječ: | 2 Ovako mi reče Gospodin: “Način…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "JER 28:8",
+      "detail": "verse 8 was embedded in verse 7: …ši i na uši svega naroda: | 8 Davni proroci koji bijahu prij…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "JER 30:5",
+      "detail": "verse 5 was embedded in verse 4: …rekao o Izraelu i o Judi. | 5 Jer ovako govori GOSPODIN: “Ču…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "JER 30:19",
+      "detail": "verse 19 was embedded in verse 18: … će ostati na svoj način. | 19 I izlazit će iz njih zahvaljiv…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "JER 31:40",
+      "detail": "verse 40 was embedded in verse 39: …eba i zaokrenuti k Goatu. | 40 I sva dolina mrtvih tjelesa i …"
+    },
+    {
+      "kind": "manual_replace",
+      "ref": "JER 31:35",
+      "detail": "OCR '2' for 'i' (KJV: and the ordinances of the moon)"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "JER 32:8",
+      "detail": "verse 8 was embedded in verse 7: …eljsko pravo daje kupiš.’ | 8 Tako je Hanamel, sin moga stri…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "JER 33:6",
+      "detail": "verse 6 was embedded in verse 5: …voje lice od ovoga grada. | 6 Evo, donijet ću zdravlje i izl…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "JER 33:24",
+      "detail": "verse 24 was embedded in verse 23: …dinova Jeremiji, rekavši: | 24 “Nisi li zapazio što je ovaj n…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "JER 36:26",
+      "detail": "verse 26 was embedded in verse 25: …ak, ali ih on ne posluša. | 26 Nego kralj zapovjedi Jerahmeel…"
+    },
+    {
+      "kind": "manual_replace",
+      "ref": "JER 36:7",
+      "detail": "OCR 'G0SPQDIN' for 'GOSPODIN'"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "JER 38:11",
+      "detail": "verse 11 was embedded in verse 10: …unara prije negoli umre.” | 11 Tako Ebed-Melek povede sa sobo…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "JER 38:12",
+      "detail": "verse 12 was embedded in verse 11: … spusti Jeremiji u bunar. | 12 I reče Jeremiji Ebed-Melek, Et…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "JER 42:10",
+      "detail": "verse 10 was embedded in verse 9: …nesem vašu smjernu molbu: | 10 ‘Ako i dalje ostanete u ovoj z…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "JER 47:2",
+      "detail": "verse 2 was embedded in verse 1: …li je faraon udario Gazu. | 2 Ovako govori Gospodin: “Gle, s…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "JER 48:4",
+      "detail": "verse 4 was embedded in verse 3: …ranje i veliko razaranje. | 4 Moab je razoren; čuje se plač …"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "JER 48:46",
+      "detail": "verse 46 was embedded in verse 45: …abu i tjeme buntovnicima. | 46 Jao tebi, Moabe! Narod Kemošov…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "JER 50:27",
+      "detail": "verse 27 was embedded in verse 26: …a od nje ništa ne ostane. | 27 Pokoljite sve junce njezine; n…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "JER 50:37",
+      "detail": "verse 37 was embedded in verse 36: … i oni će u očaj zapasti. | 37 Mačje nad njihovim konjima, i …"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "JER 51:40",
+      "detail": "verse 40 was embedded in verse 39: …ude se”, govori GOSPODIN. | 40 “Oborit ću ih kao janjad na kl…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "JER 51:51",
+      "detail": "verse 51 was embedded in verse 50: …m Jeruzalem dođe u misli. | 51 Smeteni smo, zato što smo čuli…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "JER 51:60",
+      "detail": "verse 60 was embedded in verse 59: … taj Seraja smireni knez. | 60 Tako Jeremija napisa u knjigu …"
+    },
+    {
+      "kind": "restored_verse_number",
+      "ref": "LAM 1:16",
+      "detail": "unnumbered paragraph taken as verse 16: Zbog toga plačem; oko moje, oko moje vodu lije, jer je dalek"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "LAM 1:4",
+      "detail": "verse 4 was embedded in verse 3: …ograbiše je u tjesnacima. | 4 Putovi sionski tuguju, jer nit…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "LAM 1:18",
+      "detail": "verse 18 was embedded in verse 17: …a kao žena za mjesečnice. | 18 GOSPO-DIN je pravedan; jer ja …"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "LAM 2:3",
+      "detail": "razgo- rio -> razgorio"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "EZK 1:13",
+      "detail": "verse 13 was embedded in verse 12: …se okretala kada su išla. | 13 Što se tiče obličja živih bića…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "EZK 3:2",
+      "detail": "verse 2 was embedded in verse 1: …govoriti domu Izraelovu.” | 2 Tako ja otvorih usta, a on mi …"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "EZK 5:3",
+      "detail": "verse 3 was embedded in verse 2: … ću isukati mač za njima. | 3 Uzmi nešto malo od toga i svež…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "EZK 14:3",
+      "detail": "verse 3 was embedded in verse 2: …ječ GOSPODINOVA govoreći: | 3 “Sine čovječji, ovi ljudi su s…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "EZK 14:10",
+      "detail": "verse 10 was embedded in verse 9: …iz svoga naroda, Izraela. | 10 Obojica će snositi kaznu za sv…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "EZK 16:16",
+      "detail": "verse 16 was embedded in verse 15: …azio; ono bijaše njegovo. | 16 I od svoje si odjeće uzimala t…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "EZK 16:57",
+      "detail": "verse 57 was embedded in verse 56: … u dan svoje uznositosti, | 57 prije negoli je razotkrivena t…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "EZK 20:13",
+      "detail": "verse 13 was embedded in verse 12: …PODIN koji ih posvećujem. | 13 Ali dom Izraelov se pobunio pr…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "EZK 20:28",
+      "detail": "verse 28 was embedded in verse 27: …tup protiv mene počinili. | 28 Jer kad sam ih uveo u zemlju z…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "EZK 20:29",
+      "detail": "verse 29 was embedded in verse 28: …zlijevah svoje ljevanice. | 29 Tada im rekoh: ‘Što Je ta uzvi…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "EZK 20:48",
+      "detail": "verse 48 was embedded in verse 47: …era u njemu će izgorjeti. | 48 I vidjet će svako tijelo da sa…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "EZK 23:25",
+      "detail": "verse 25 was embedded in verse 24: …ti prema svojim sudovima. | 25 Upravit ću svoju ljubomoru pro…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "EZK 27:12",
+      "detail": "verse 12 was embedded in verse 11: …rasotu učinili savršenom. | 12 Taršiš je trgovao s tobom zbog…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "EZK 27:25",
+      "detail": "verse 25 was embedded in verse 24: …načinjenima od cedrovine. | 25 Taršiške lađe pjevale su o teb…"
+    },
+    {
+      "kind": "ocr_slash_e",
+      "ref": "EZK 27:16",
+      "detail": "' /e' -> ' je'"
+    },
+    {
+      "kind": "ocr_slash_e",
+      "ref": "EZK 29:9",
+      "detail": "'/e' -> ' je'"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "EZK 30:26",
+      "detail": "verse 26 was embedded in verse 25: …i nad zemljom egipatskom. | 26 I rasijat ću Egipćane među nar…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "EZK 33:32",
+      "detail": "verse 32 was embedded in verse 31: …ovo srce ide za pohlepom. | 32 A gle, ti si im kao dražesna p…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "EZK 41:20",
+      "detail": "verse 20 was embedded in verse 19: …eno uokolo po svemu Domu. | 20 Od tla do prostora nad vratima…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "EZK 42:7",
+      "detail": "verse 7 was embedded in verse 6: …li donje i srednje odaje. | 7 A zidu lcoji bijaše vani sučel…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "EZK 42:18",
+      "detail": "verse 18 was embedded in verse 17: …ka mjernom trskom uokolo. | 18 Izmjerio je južnu stranu: pet …"
+    },
+    {
+      "kind": "garbled_verse_number",
+      "ref": "EZK 44:31",
+      "detail": "paragraph '3 I Svećenik neka ne jede ni od čega što…' read as verse 31"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "EZK 47:2",
+      "detail": "verse 2 was embedded in verse 1: …s južne strane žrtvenika. | 2 Tada me izvede na sjeverna vra…"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "DAN 1:17",
+      "detail": "uče- nosti -> učenosti"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "DAN 2:29",
+      "detail": "verse 29 was embedded in verse 28: …vojoj postelji, jesu ovo: | 29 Što se tiče tebe, o kralju, te…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "DAN 2:44",
+      "detail": "verse 44 was embedded in verse 43: …ljezo ne miješa s glinom. | 44 U doba tih kraljeva Bog nebesk…"
+    },
+    {
+      "kind": "join_hyphenated_lines",
+      "ref": "DAN 3:26",
+      "detail": "…ato Šadrak, Me- + šak i Abed-Nego…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "DAN 3:20",
+      "detail": "verse 20 was embedded in verse 19: …li se obično zagrijavala. | 20 Zatim najmoćnijim ljudima koji…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "DAN 4:20",
+      "detail": "verse 20 was embedded in verse 19: …je tvojim neprijateljima. | 20 Stablo koje si vidio, koje je …"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "DAN 4:21",
+      "detail": "verse 21 was embedded in verse 20: …egov vidokrug svu zemlju, | 21 čije lišće bijaše lijepo, i bi…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "DAN 5:5",
+      "detail": "verse 5 was embedded in verse 4: …a, od drveta i od kamena. | 5 Istoga trena pojaviše se prsti…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "DAN 6:19",
+      "detail": "verse 19 was embedded in verse 18: … njega, i napusti ga san. | 19 I ustade kralj rano u zoru te …"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "DAN 8:13",
+      "detail": "verse 13 was embedded in verse 12: …djelovao je i napredovao. | 13 Tada čuh jednoga sveca govorit…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "HOS 12:13",
+      "detail": "verse 13 was embedded in verse 12: …l, za ženu je ovce čuvao. | 13 Po proroku je Gospodin izveo I…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "HOS 14:5",
+      "detail": "verse 5 was embedded in verse 4: …rdžba odvratila od njega. | 5 Bit ću kao rosa Izraelu: on će…"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "JOL 1:12",
+      "detail": "mo- granj -> mogranj"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "JOL 1:14",
+      "detail": "sa- zovite -> sazovite"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "JOL 2:20",
+      "detail": "istoč- nome -> istočnome"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "JOL 3:12",
+      "detail": "Jeho- šafatovu -> Jehošafatovu"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "AMO 1:11",
+      "detail": "razdi- rala -> razdirala"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "AMO 4:13",
+      "detail": "verse 13 was embedded in verse 12: …neš svoga Boga, Izraele.” | 13 Jer, evo, onome koji oblikuje …"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "AMO 5:8",
+      "detail": "verse 8 was embedded in verse 7: …nost na zemlji napuštate, | 8 tražite onoga tko stvara sedam…"
+    },
+    {
+      "kind": "ocr_slash_e",
+      "ref": "AMO 5:18",
+      "detail": "'_/e' -> ' je'"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "OBA 1:7",
+      "detail": "za- daše -> zadaše"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "JON 3:1",
+      "detail": "drop-cap letter missing; KJV opens 'And'"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "MIC 3:10",
+      "detail": "verse 10 was embedded in verse 9: …vu jednakost izopačujete. | 10 Oni krvlju Sion grade i Jeruza…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "NAM 3:17",
+      "detail": "verse 17 was embedded in verse 16: …moljac pokvari, i odleti. | 17 Okrunjeni tvoj i su kao skakav…"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "HAB 1:8",
+      "detail": "Ko- nji -> Konji"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "HAB 2:11",
+      "detail": "verse 11 was embedded in verse 10: …svoje duše si sagriješio. | 11 Jer će iz zida kamen vikati i …"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "ZEP 2:6",
+      "detail": "verse 6 was embedded in verse 5: …ondje ne bude stanovnika. | 6 Morska obala će biti za nastam…"
+    },
+    {
+      "kind": "restored_verse_number",
+      "ref": "HAG 2:10",
+      "detail": "unnumbered paragraph taken as verse 10: Dvadeset i četvrtoga dana devetoga mjeseca, u drugoj godini "
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "HAG 2:2",
+      "detail": "Ze- rubabelu -> Zerubabelu"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "ZEC 1:6",
+      "detail": "nami- slio -> namislio"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "ZEC 3:1",
+      "detail": "drop-cap letter missing; KJV opens 'And'"
+    },
+    {
+      "kind": "ocr_slash_e",
+      "ref": "ZEC 5:6",
+      "detail": "' /e' -> ' je'"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "ZEC 10:1",
+      "detail": "drop-cap 'I' misread as 'l' (Ištite)"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "MAL 2:7",
+      "detail": "verse 7 was embedded in verse 6: …od pokvarenosti odvratio. | 7 Jer usta svećenikova trebaju č…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "MAT 7:20",
+      "detail": "verse 20 was embedded in verse 19: …siječe se i u oganj baca. | 20 Stoga ćete ih prepoznati po nj…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "MAT 7:29",
+      "detail": "verse 29 was embedded in verse 28: …zaneseno njegovim naukom; | 29 jer učio ih je kao onaj tko im…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "MAT 8:12",
+      "detail": "verse 12 was embedded in verse 11: …, u kraljevstvu nebeskom. | 12 Ali djeca kraljevstva će biti …"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "MAT 9:7",
+      "detail": "verse 7 was embedded in verse 6: …oju postelju i idi kući!” | 7 I ustade on te ode svojoj kući…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "MAT 13:46",
+      "detail": "verse 46 was embedded in verse 45: …raga za lijepim biserima, | 46 koji, kada pronađe jedan drago…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "MAT 14:10",
+      "detail": "verse 10 was embedded in verse 9: …zapovjedi da joj se dade. | 10 I posla da se odsječe glavu Iv…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "MAT 15:6",
+      "detail": "verse 6 was embedded in verse 5: …o od mene trebaš dobiti’, | 6 i ne poštuje svoga oca ili svo…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "MAT 16:6",
+      "detail": "verse 6 was embedded in verse 5: …zaboravili ponijeti kruh. | 6 Tada im Isus reče: “Pazite i č…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "MAT 16:19",
+      "detail": "verse 19 was embedded in verse 18: …pakla neće je nadvladati. | 19 I dat ću ti ključeve kraljevst…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "MAT 17:16",
+      "detail": "verse 16 was embedded in verse 15: …a u oganj i često u vodu. | 16 Doveo sam ga tvojim učenicima,…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "MAT 21:4",
+      "detail": "verse 4 was embedded in verse 3: … on će ih odmah poslati.” | 4 Sve se to zbilo da se ispuni o…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "MAT 21:46",
+      "detail": "verse 46 was embedded in verse 45: …idješe da o njima govori. | 46 Ali kada pokušaše staviti ruke…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "MAT 24:16",
+      "detail": "verse 16 was embedded in verse 15: …tko čita, neka razumije), | 16 neka tada oni koji budu u Jude…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "MAT 24:20",
+      "detail": "verse 20 was embedded in verse 19: …a i dojiljama u one dane! | 20 I molite da bijeg vaš ne bude …"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "MAT 27:12",
+      "detail": "verse 12 was embedded in verse 11: …Isus mu reče: “Ti kažeš.” | 12 I dok su ga svećenički glavari…"
+    },
+    {
+      "kind": "manual_replace",
+      "ref": "MAT 27:43",
+      "detail": "OCR '011' for 'on'"
+    },
+    {
+      "kind": "restored_verse_number",
+      "ref": "MRK 1:26",
+      "detail": "unnumbered paragraph taken as verse 26: Nečisti ga duh potrese i, povi- kavši jakim glasom, iziđe iz"
+    },
+    {
+      "kind": "restored_verse_number",
+      "ref": "MRK 1:27",
+      "detail": "unnumbered paragraph taken as verse 27: I zadiviše se svi, tako da se međusobno pitahu govoreći: “Št"
+    },
+    {
+      "kind": "restored_verse_number",
+      "ref": "MRK 1:28",
+      "detail": "unnumbered paragraph taken as verse 28: I odmah se glas o njemu proširi po svoj galilejskoj okolici."
+    },
+    {
+      "kind": "restored_verse_number",
+      "ref": "MRK 1:29",
+      "detail": "unnumbered paragraph taken as verse 29: I odmah, čim su izišli iz sinagoge, zajedno s Jakovom i Ivan"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "MRK 1:3",
+      "detail": "poravni- te -> poravnite"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "MRK 1:26",
+      "detail": "povi- kavši -> povikavši"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "MRK 1:40",
+      "detail": "prekli- njući -> preklinjući"
+    },
+    {
+      "kind": "garbled_verse_number",
+      "ref": "MRK 2:22",
+      "detail": "paragraph '2 I nitko ne ulijeva novo vino u stare m…' read as verse 22"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "MRK 2:28",
+      "detail": "verse 28 was embedded in verse 27: … a ne čovjek radi subote: | 28 stoga je Sin čovječji Gospodar…"
+    },
+    {
+      "kind": "garbled_verse_number",
+      "ref": "MRK 3:20",
+      "detail": "paragraph '201 opet se okupilo mnoštvo, tako da ni …' read as verse 20"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "MRK 3:16",
+      "detail": "verse 16 was embedded in verse 15: …lesti i izgoniti zloduhe: | 16 Šimuna, kojemu dade ime Petar;…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "MRK 3:21",
+      "detail": "verse 21 was embedded in verse 20: …kruha nisu mogli pojesti. | 21 A kada su to čuli njegovi, dođ…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "MRK 3:24",
+      "detail": "verse 24 was embedded in verse 23: …ona može izgoniti Sotonu? | 24 I ako se neko kraljevstvo samo…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "MRK 5:25",
+      "detail": "verse 25 was embedded in verse 24: … mnoštvo i pritiskalo ga. | 25 A neka žena, koja je dvanaest …"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "MRK 6:10",
+      "detail": "verse 10 was embedded in verse 9: …ijevaju se u dvije halje. | 10 I reče im: ‘Gdje god u kuću uđ…"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "MRK 6:1",
+      "detail": "drop-cap letter missing; KJV opens 'And'"
+    },
+    {
+      "kind": "garbled_verse_number",
+      "ref": "MRK 7:18",
+      "detail": "paragraph '8 I reče im: “Zar ni vi ne razumijete? N…' read as verse 18"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "MRK 7:1",
+      "detail": "drop-cap letter missing; KJV opens 'Then'"
+    },
+    {
+      "kind": "restored_verse_number",
+      "ref": "MRK 13:1",
+      "detail": "unnumbered paragraph taken as verse 1: A kada je izlazio iz Hrama, .reče mu jedan od njegovih učeni"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "MRK 13:18",
+      "detail": "verse 18 was embedded in verse 17: …nicama i onima koje doje! | 18 I molite da vaš bijeg ne bude …"
+    },
+    {
+      "kind": "ocr_slash_e",
+      "ref": "MRK 13:21",
+      "detail": "'/e' -> ' je'"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "MRK 14:39",
+      "detail": "verse 39 was embedded in verse 38: …an, ali je tijelo slabo.” | 39 I ponovno ode te se pomoli gov…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "MRK 14:49",
+      "detail": "verse 49 was embedded in verse 48: …toljagama da me uhvatite? | 49 Danomice sam bio s vama u Hram…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "MRK 14:50",
+      "detail": "verse 50 was embedded in verse 49: …oraju se ispuniti Pisma.” | 50 i napustiše ga svi i pobjegoše…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "MRK 15:38",
+      "detail": "verse 38 was embedded in verse 37: …kim glasom i predade duh. | 38 I razdera se hramski zastor na…"
+    },
+    {
+      "kind": "garbled_verse_number",
+      "ref": "LUK 1:31",
+      "detail": "paragraph '311 evo, začet ćeš i roditi sina; i nazv…' read as verse 31"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "LUK 1:20",
+      "detail": "zani- jemit -> zanijemit"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "LUK 2:20",
+      "detail": "verse 20 was embedded in verse 19: …ala o njima u svome srcu. | 20 I vratiše se pastiri slaveći i…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "LUK 2:46",
+      "detail": "verse 46 was embedded in verse 45: …g u Jeruzalem tražeći ga. | 46 Nakon tri dana nađoše ga u Hra…"
+    },
+    {
+      "kind": "ocr_slash_e",
+      "ref": "LUK 4:18",
+      "detail": "'/e' -> ' je'"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "LUK 8:54",
+      "detail": "verse 54 was embedded in verse 53: …mu se znajući daje umrla. | 54 No on ih sve istjera van, uhva…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "LUK 9:16",
+      "detail": "verse 16 was embedded in verse 15: …ako te ih sve posjednuše. | 16 Tada on uze pet hljebova i dvi…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "LUK 9:40",
+      "detail": "verse 40 was embedded in verse 39: …upa od njega satirući ga. | 40 Molio sam tvoje učenike da ga …"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "LUK 9:62",
+      "detail": "verse 62 was embedded in verse 61: …ostim od svojih ukućana.” | 62 No Isus mu reče: “Nitko tko st…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "LUK 10:4",
+      "detail": "verse 4 was embedded in verse 3: …s kao janjad među vukove. | 4 Nemojte sa sobom nositi ni nov…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "LUK 10:16",
+      "detail": "verse 16 was embedded in verse 15: …akla ćeš biti strovaljen. | 16 Onaj tko sluša vas, mene sluša…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "LUK 11:21",
+      "detail": "verse 21 was embedded in verse 20: …na vas kraljevstvo Božje. | 21 Sve dok jaki naoružan čuva svo…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "LUK 12:35",
+      "detail": "verse 35 was embedded in verse 34: …ondje će vam biti i srce. | 35 Neka vam bokovi budu opasani i…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "LUK 12:46",
+      "detail": "verse 46 was embedded in verse 45: …esti i piti i opijati se, | 46 doći će gospodar toga sluge u …"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "LUK 15:4",
+      "detail": "verse 4 was embedded in verse 3: …n ovu usporedbu govoreći: | 4 “Koji to čovjek od vas, ako im…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "LUK 15:26",
+      "detail": "verse 26 was embedded in verse 25: …i, začu on svirku i ples. | 26 I dozva jednoga od slugu i ras…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "LUK 18:16",
+      "detail": "verse 16 was embedded in verse 15: …ici, vidjevši to, korili. | 16 No Isus ih dozva k sebi i reče…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "LUK 20:24",
+      "detail": "verse 24 was embedded in verse 23: …im: “Zašto me iskušavate? | 24 Pokažite mi novčić. Čiju sliku…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "LUK 21:18",
+      "detail": "verse 18 was embedded in verse 17: …s mrziti zbog moga imena. | 18 Ali vama ni vlas s glave neće …"
+    },
+    {
+      "kind": "garbled_verse_number",
+      "ref": "LUK 22:62",
+      "detail": "paragraph '621 iziđe Petar van i gorko zaplaka.…' read as verse 62"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "LUK 24:38",
+      "detail": "verse 38 was embedded in verse 37: …smatrahu da gledaju duha. | 38 I reče im on: “Zašto ste uznem…"
+    },
+    {
+      "kind": "restored_verse_number",
+      "ref": "JHN 1:19",
+      "detail": "unnumbered paragraph taken as verse 19: A ovo je svjedočanstvo Ivanovo kad su mu Židovi iz Jeruzalem"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "JHN 1:45",
+      "detail": "Mojsi- je -> Mojsije"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "JHN 5:42",
+      "detail": "verse 42 was embedded in verse 41: …vu od ljudi ja ne primam, | 42 ali vas upoznah, da nemate lju…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "JHN 6:36",
+      "detail": "verse 36 was embedded in verse 35: …ne, neće žednjeti nikada. | 36 Ali rekoh vam: I vidjeli ste m…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "JHN 6:47",
+      "detail": "verse 47 was embedded in verse 46: …od Boga, on je vidio Oca. | 47 Zaista, zaista, kažem vam: Ona…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "JHN 6:49",
+      "detail": "verse 49 was embedded in verse 48: …Ja sam taj kruh života. | 49 Vaši su oci jeli manu u pustin…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "JHN 7:49",
+      "detail": "verse 49 was embedded in verse 48: …izeja povjerovao u njega? | 49 Ali ova svjetina, koja ne pozn…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "JHN 8:16",
+      "detail": "verse 16 was embedded in verse 15: …jelu; ja ne sudim nikoga. | 16 A ako i sudim, moj sud je isti…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "JHN 8:26",
+      "detail": "verse 26 was embedded in verse 25: …što vam rekoh na početku. | 26 Mnogo toga imam o vama govorit…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "JHN 8:59",
+      "detail": "verse 59 was embedded in verse 58: …Abraham bijaše, Ja jesam. | 59 Nato pograbiše kamenje da bace…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "JHN 9:34",
+      "detail": "verse 34 was embedded in verse 33: …e bi mogao činiti ništa.” | 34 Ođgovoriše mu, rekavši: “Sav s…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "JHN 11:36",
+      "detail": "verse 36 was embedded in verse 35: …Isus zaplaka. | 36 Nato Židovi rekoše: “Gle kako …"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "JHN 11:37",
+      "detail": "verse 37 was embedded in verse 36: …: “Gle kako ga je volio!” | 37 A neki od njih rekoše: “Nije l…"
+    },
+    {
+      "kind": "garbled_verse_number",
+      "ref": "JHN 13:19",
+      "detail": "paragraph '9 Već vam sada kažem, prije negoli se do…' read as verse 19"
+    },
+    {
+      "kind": "stray_symbol",
+      "ref": "JHN 13:18",
+      "detail": "' *'"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "JHN 17:16",
+      "detail": "verse 16 was embedded in verse 15: …nego da ih očuvaš od zla. | 16 Oni nisu od svijeta, kao što n…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "JHN 19:28",
+      "detail": "verse 28 was embedded in verse 27: …asa taj učenik k svojima. | 28 Nakon toga Isus, znajući da je…"
+    },
+    {
+      "kind": "manual_replace",
+      "ref": "ACT 1:26",
+      "detail": "OCR '11a' for 'na'"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "ACT 2:28",
+      "detail": "verse 28 was embedded in verse 27: …Svetac ugleda raspadanje. | 28 Obznanio si mi putove života, …"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "ACT 2:1",
+      "detail": "drop-cap letter missing; KJV opens 'And'"
+    },
+    {
+      "kind": "restored_verse_number",
+      "ref": "ACT 4:1",
+      "detail": "unnumbered paragraph taken as verse 1: I dok su oni još govorili narodu, priđoše im svećenici, zapo"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "ACT 5:7",
+      "detail": "verse 7 was embedded in verse 6: … ga, izniješe i pokopaše. | 7 Otprilike tri sata nakon toga …"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "ACT 8:16",
+      "detail": "verse 16 was embedded in verse 15: …jih da prime Duha Svetoga | 16 (jer on još ni na koga od njih…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "ACT 8:18",
+      "detail": "verse 18 was embedded in verse 17: …oni primiše Duha Svetoga. | 18 Kada Šimun vidje da se polagan…"
+    },
+    {
+      "kind": "restored_verse_number",
+      "ref": "ACT 14:1",
+      "detail": "unnumbered paragraph taken as verse 1: U Ikoniju uđoše zajedno u židovsku sinagogu i govorahu tako "
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "ACT 14:25",
+      "detail": "verse 25 was embedded in verse 24: …jom, stigoše u Pamfiliju. | 25 Propovijedavši riječ u Pergi, …"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "ACT 15:16",
+      "detail": "verse 16 was embedded in verse 15: …oroka; kao što je pisano: | 16 ‘Nakon toga ću se vratiti i po…"
+    },
+    {
+      "kind": "number_kept_as_text",
+      "ref": "ACT 19:13",
+      "detail": "paragraph starting with '151' kept as continuation: 151 odgovori zao duh i reče: “Isusa poznajem i Pavla znam, ali tko ste"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "ACT 19:14",
+      "detail": "verse 14 was embedded in verse 13: …ojega Pavao propovijeda.” | 14 A bijahu to sedmorica sinova n…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "ACT 19:15",
+      "detail": "verse 15 was embedded in verse 14: …ika, koji su tako činili. | 15 I odgovori zao duh i reče: “Is…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "ACT 19:33",
+      "detail": "verse 33 was embedded in verse 32: … zbog čega su se okupili. | 33 Tada iz mnoštva izvukoše Aleks…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "ACT 20:6",
+      "detail": "verse 6 was embedded in verse 5: …je i čekali nas u Troadi, | 6 a mi nakon dana beskvasnoga kr…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "ACT 20:28",
+      "detail": "verse 28 was embedded in verse 27: …stiti vam sav naum Božji. | 28 Pazite, dakle, na sebe i na sv…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "ACT 23:8",
+      "detail": "verse 8 was embedded in verse 7: …a te se mnoštvo podijeli. | 8 Jer saduceji tvrde da nema usk…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "ACT 23:26",
+      "detail": "verse 26 was embedded in verse 25: …a on pismo na ovaj način: | 26 “Klaudije Lizija pozdravlja pr…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "ACT 26:6",
+      "detail": "verse 6 was embedded in verse 5: … vjere živio kao farizej. | 6 A sada stojim ovdje i sudi mi …"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "ACT 26:8",
+      "detail": "verse 8 was embedded in verse 7: …alju Agripa, tuže Židovi. | 8 Zašto nevjerojatnim smatrate t…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "ACT 27:13",
+      "detail": "verse 13 was embedded in verse 12: …apadu, i ondje prezimili. | 13 A kada je blago zapuhao južnja…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "ROM 1:14",
+      "detail": "verse 14 was embedded in verse 13: …o i među drugim poganima. | 14 Dužnik sam i Grcima i barbarim…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "ROM 3:15",
+      "detail": "verse 15 was embedded in verse 14: …im puna kletve i gorčine, | 15 noge su im hitre da proliju kr…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "ROM 3:18",
+      "detail": "verse 18 was embedded in verse 17: …i put mira nisu upoznali: | 18 nema straha Božjega pred njiho…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "ROM 3:23",
+      "detail": "verse 23 was embedded in verse 22: …jeruju; jer nema razlike: | 23 jer svi su sagriješili i lišen…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "ROM 5:5",
+      "detail": "verse 5 was embedded in verse 4: …nost, a prokušanost nadu. | 5 A nada ne postiđuje; jer je lj…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "ROM 9:5",
+      "detail": "verse 5 was embedded in verse 4: … bogoštovlje, i obećanja; | 5 njihovi su oci, od njih je i K…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "ROM 9:22",
+      "detail": "verse 22 was embedded in verse 21: …asno, a drugu za nečasno? | 22 A što ako je Bog, htijući iska…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "ROM 10:15",
+      "detail": "verse 15 was embedded in verse 14: …e čuti bez propovjednika? | 15 A kako li će propovijedati ako…"
+    },
+    {
+      "kind": "garbled_verse_number",
+      "ref": "1CO 1:17",
+      "detail": "paragraph '15 Jer nije me Krist poslao krstiti, neg…' read as verse 17"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "1CO 2:16",
+      "detail": "verse 16 was embedded in verse 15: …njega nitko ne prosuđuje. | 16 Jer tko je upoznao um Gospodin…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "1CO 3:4",
+      "detail": "verse 4 was embedded in verse 3: …i i ne hodite li ljudski? | 4 Jer kada jedan govori: “Ja sam…"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "1CO 3:1",
+      "detail": "drop-cap letter missing; KJV opens 'And'"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "1CO 5:13",
+      "detail": "verse 13 was embedded in verse 12: …li vi one koji su unutra? | 13 A onima vani sudi Bog. Stoga u…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "1CO 7:9",
+      "detail": "verse 9 was embedded in verse 8: …njih ako ostanu kao i ja. | 9 Ali ako se ne mogu suzdržati, …"
+    },
+    {
+      "kind": "ocr_digit_word",
+      "ref": "1CO 7:25",
+      "detail": "…A 0 djevicama n… : '0' -> 'o'"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "1CO 9:17",
+      "detail": "verse 17 was embedded in verse 16: …vanđelje ne propovijedam! | 17 Jer činim li to dragovoljno, i…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "1CO 12:15",
+      "detail": "verse 15 was embedded in verse 14: …ije jedan ud, nego mnogi. | 15 Ako noga kaže: “Budući da nisa…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "1CO 13:7",
+      "detail": "verse 7 was embedded in verse 6: …i, nego se raduje istini; | 7 sve trpi, sve vjeruje, svemu s…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "1CO 15:2",
+      "detail": "verse 2 was embedded in verse 1: …imili i u kojemu stojite; | 2 po kojemu ste i spašeni, ako p…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "1CO 15:6",
+      "detail": "verse 6 was embedded in verse 5: …a, a zatim Dvanaestorica. | 6 Nakon toga ga je odjednom vidj…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "1CO 15:7",
+      "detail": "verse 7 was embedded in verse 6: …stala, no neki su usnuli. | 7 Nakon toga ga je vidio Jakov, …"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "1CO 16:9",
+      "detail": "verse 9 was embedded in verse 8: …ću ostati do Pedesetnice. | 9 Jer vrata su mi se otvorila ve…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "2CO 8:11",
+      "detail": "verse 11 was embedded in verse 10: …em već prije godinu dana. | 11 A sada i izvedite to djelo da,…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "GAL 5:16",
+      "detail": "verse 16 was embedded in verse 15: …jedni druge ne proždrete. | 16 Velim, dakle: Hodite u Duhu i …"
+    },
+    {
+      "kind": "manual_split",
+      "ref": "GAL 6:14",
+      "detail": "verse 15 merged into 14 without a number"
+    },
+    {
+      "kind": "restored_verse_number",
+      "ref": "EPH 1:12",
+      "detail": "unnumbered paragraph taken as verse 12: da budemo na hvalu njegove slave mi koji smo se već prije po"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "EPH 2:1",
+      "detail": "drop-cap letter missing; KJV opens 'And'"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "EPH 4:27",
+      "detail": "verse 27 was embedded in verse 26: …e zađe nad vašom srdžbom; | 27 i ne dajte mjesta đavlu.…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "PHP 4:6",
+      "detail": "verse 6 was embedded in verse 5: …udima. Gospodin je blizu. | 6 Ne budite zabrinuti ni za što,…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "PHP 4:22",
+      "detail": "verse 22 was embedded in verse 21: …as braća koja su sa mnom. | 22 Pozdravljaju vas svi sveti, os…"
+    },
+    {
+      "kind": "manual_split",
+      "ref": "PHP 4:9",
+      "detail": "only the last words of verse 10 survive in the source"
+    },
+    {
+      "kind": "restored_verse_number",
+      "ref": "COL 1:12",
+      "detail": "unnumbered paragraph taken as verse 12: Zahvaljujemo Ocu, koji nas je osposobio da budemo dionicima "
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "COL 1:4",
+      "detail": "lju- bav -> ljubav"
+    },
+    {
+      "kind": "manual_move_to_previous",
+      "ref": "2TH 1:2",
+      "detail": "source paragraph '2 Gospodinu Isusu Kristu: 2 Milost…': the first '2' is OCR for 'i' and the words belong to verse 1 (KJV 2Th 1:1 ends 'and the Lord Jesus Christ:')"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "1TI 2:3",
+      "detail": "verse 3 was embedded in verse 2: … pobožnosti i čestitosti. | 3 Jer to je dobro i ugodno pred …"
+    },
+    {
+      "kind": "ocr_bracket_j",
+      "ref": "1TI 4:11",
+      "detail": "'.]' -> 'j'"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "TIT 1:10",
+      "detail": "pra- znorječivi -> praznorječivi"
+    },
+    {
+      "kind": "manual_split",
+      "ref": "TIT 3:4",
+      "detail": "verse number 5 misread as 's'"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "HEB 3:9",
+      "detail": "verse 9 was embedded in verse 8: … dan iskušenja u pustari; | 9 kada su me iskušavali oci vaši…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "HEB 7:10",
+      "detail": "verse 10 was embedded in verse 9: …evi, koji desetinu prima; | 10 jer on još bijaše u bokovima s…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "HEB 7:13",
+      "detail": "verse 13 was embedded in verse 12: …azi i do promjene zakona; | 13 jer onaj o kome je to rečeno, …"
+    },
+    {
+      "kind": "garbled_verse_number",
+      "ref": "1PE 1:17",
+      "detail": "paragraph '171 ako Ocem nazivate njega koji neprist…' read as verse 17"
+    },
+    {
+      "kind": "restored_verse_number",
+      "ref": "2PE 1:12",
+      "detail": "unnumbered paragraph taken as verse 12: Stoga neću biti nemaran i uvijek ću vas na to podsjećati, pr"
+    },
+    {
+      "kind": "manual_split",
+      "ref": "1JN 3:14",
+      "detail": "verse 15 merged into 14 without a number"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "1JN 4:5",
+      "detail": "verse 5 was embedded in verse 4: …i onaj koji je u svijetu. | 5 Oni su od svijeta: zato svjets…"
+    },
+    {
+      "kind": "dehyphenate",
+      "ref": "JUD 1:18",
+      "detail": "bezbož- nim -> bezbožnim"
+    },
+    {
+      "kind": "duplicate_chapter_removed",
+      "ref": "REV 2",
+      "detail": "chapter 2 appears twice in the source (similarity 1.00); second copy dropped"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "REV 3:16",
+      "detail": "verse 16 was embedded in verse 15: …ih da si studen ili vruć; | 16 ali stoga što si mlak, ni stud…"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "REV 5:1",
+      "detail": "drop-cap letter missing; KJV opens 'And'"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "REV 6:1",
+      "detail": "drop-cap letter missing; KJV opens 'And'"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "REV 9:1",
+      "detail": "drop-cap letter missing; KJV opens 'And'"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "REV 11:1",
+      "detail": "drop-cap 'I' printed lowercase"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "REV 14:9",
+      "detail": "verse 9 was embedded in verse 8: … bluda opila sve narode.” | 9 i treći anđeo dođe za njima go…"
+    },
+    {
+      "kind": "split_merged_verse",
+      "ref": "REV 17:4",
+      "detail": "verse 4 was embedded in verse 3: …dam glava i deset rogova. | 4 I bijaše žena odjevena u grimi…"
+    },
+    {
+      "kind": "manual_fix_start",
+      "ref": "REV 17:1",
+      "detail": "drop-cap letter missing; KJV opens 'And'"
+    }
+  ],
+  "anomalies": [
+    {
+      "kind": "missing_chapter",
+      "ref": "JOB 22",
+      "detail": "chapter(s) [22] are not in the source document (marker jumps from 21 to 23)"
+    },
+    {
+      "kind": "lost_initial_letter",
+      "ref": "PSA 124:1",
+      "detail": "first verse starts lowercase (drop-cap letter missing in source): da nije bolo GOSPODINA’ koji bijaše na n"
+    },
+    {
+      "kind": "lost_initial_letter",
+      "ref": "ECC 2:1",
+      "detail": "first verse starts lowercase (drop-cap letter missing in source): rekoh u svome srcu: “Daj sada da te isku"
+    },
+    {
+      "kind": "truncated_in_source",
+      "ref": "PHP 4:10",
+      "detail": "only the last words of verse 10 survive in the source"
+    },
+    {
+      "kind": "extra_verses",
+      "ref": "3JN 1",
+      "detail": "extra [15] (KJV has 14) — the source splits KJV 3 John 14 into 14-15, as many Greek-based editions do"
+    }
+  ]
+}

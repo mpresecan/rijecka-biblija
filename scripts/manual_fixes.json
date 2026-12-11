@@ -1,0 +1,731 @@
+{
+ "_about": "Hand-checked fixes applied by convert.py after automatic parsing. Each split/renumber was checked against KJV verse boundaries; each fix_start restores a chapter-initial drop-cap letter that the source lost (KJV opening word noted).",
+ "fixes": [
+  {
+   "op": "renumber",
+   "ref": "GEN 40:20",
+   "to": 21,
+   "note": "paragraph printed as 20 is KJV 40:21"
+  },
+  {
+   "op": "split",
+   "ref": "GEN 40:19",
+   "remove": "19 ",
+   "at": "I bijaše trećega dana faraonov rođendan",
+   "new": 20,
+   "note": "verse 20 was printed with the number 19 and merged into 19"
+  },
+  {
+   "op": "split",
+   "ref": "JOS 13:4",
+   "remove": "s ",
+   "at": "zatim zemlja Giblijaca",
+   "new": 5,
+   "note": "verse number 5 misread as 's'"
+  },
+  {
+   "op": "split",
+   "ref": "JOS 13:25",
+   "at": "i od Hešbona do Ramat-Mispe",
+   "new": 26,
+   "note": "verse 26 line lost its number"
+  },
+  {
+   "op": "renumber",
+   "ref": "JOS 15:20",
+   "to": 21,
+   "note": "paragraph printed as 20 is KJV 15:21"
+  },
+  {
+   "op": "split",
+   "ref": "JOS 15:19",
+   "at": "To je baština plemena djece Judine",
+   "new": 20,
+   "note": "verse 20 merged into 19 without a number"
+  },
+  {
+   "op": "split",
+   "ref": "JDG 14:7",
+   "remove": "K ",
+   "at": "Nakon nekog vremena",
+   "new": 8,
+   "note": "verse number 8 misread as 'K'"
+  },
+  {
+   "op": "split",
+   "ref": "1SA 24:14",
+   "at": "Neka, stoga, GOSPODIN bude sudac",
+   "new": 15,
+   "note": "verse 15 merged into 14 without a number"
+  },
+  {
+   "op": "split",
+   "ref": "1SA 30:14",
+   "at": "I reče mu David: “Možeš li",
+   "new": 15,
+   "note": "verse 15 merged into 14 without a number"
+  },
+  {
+   "op": "split",
+   "ref": "2KI 17:12",
+   "remove": ",:i ",
+   "at": "Ipak je Gospodin svjedočio",
+   "new": 13,
+   "note": "verse number 13 misread as ',:i'"
+  },
+  {
+   "op": "split",
+   "ref": "2KI 17:13",
+   "remove": "L/| ",
+   "at": "No oni ne poslušaše",
+   "new": 14,
+   "note": "verse number 14 misread as 'L/|'"
+  },
+  {
+   "op": "split",
+   "ref": "1CH 6:14",
+   "at": "Jehosadakje otišao u sužanjstvo",
+   "new": 15,
+   "note": "verse 15 merged into 14 without a number"
+  },
+  {
+   "op": "split",
+   "ref": "JOB 8:14",
+   "at": "Oslonit će se on na svoju kuću",
+   "new": 15,
+   "note": "verse 15 merged into 14 without a number"
+  },
+  {
+   "op": "split",
+   "ref": "PSA 80:14",
+   "at": "I vinograd koji je tvoja desnica",
+   "new": 15,
+   "note": "verse 15 merged into 14 without a number"
+  },
+  {
+   "op": "split",
+   "ref": "ISA 52:4",
+   "remove": "s ",
+   "at": "A sada, što ja tu imam",
+   "new": 5,
+   "note": "verse number 5 misread as 's'"
+  },
+  {
+   "op": "split",
+   "ref": "JER 2:36",
+   "at": "Jest, otići ćeš od njega",
+   "new": 37,
+   "note": "verse 37 merged into 36 without a number"
+  },
+  {
+   "op": "split",
+   "ref": "JER 6:14",
+   "at": "Jesu li se postidjeli",
+   "new": 15,
+   "note": "verse 15 merged into 14 without a number"
+  },
+  {
+   "op": "split",
+   "ref": "GAL 6:14",
+   "at": "Jer u Kristu Isusu niti",
+   "new": 15,
+   "note": "verse 15 merged into 14 without a number"
+  },
+  {
+   "op": "split",
+   "ref": "PHP 4:9",
+   "at": "vi, no niste imali prigodu.",
+   "new": 10,
+   "note": "only the last words of verse 10 survive in the source",
+   "flag": "truncated_in_source"
+  },
+  {
+   "op": "split",
+   "ref": "TIT 3:4",
+   "remove": "s ",
+   "at": "on nas je spasio",
+   "new": 5,
+   "note": "verse number 5 misread as 's'"
+  },
+  {
+   "op": "split",
+   "ref": "1JN 3:14",
+   "at": "Tko god mrzi svoga brata",
+   "new": 15,
+   "note": "verse 15 merged into 14 without a number"
+  },
+  {
+   "op": "fix_start",
+   "ref": "GEN 4:1",
+   "from": "",
+   "to": "I ",
+   "note": "drop-cap letter missing; KJV opens 'And'"
+  },
+  {
+   "op": "fix_start",
+   "ref": "GEN 7:1",
+   "from": "",
+   "to": "I ",
+   "note": "drop-cap letter missing; KJV opens 'And'"
+  },
+  {
+   "op": "fix_start",
+   "ref": "GEN 8:1",
+   "from": "",
+   "to": "I ",
+   "note": "drop-cap letter missing; KJV opens 'And'"
+  },
+  {
+   "op": "fix_start",
+   "ref": "GEN 9:1",
+   "from": "",
+   "to": "I ",
+   "note": "drop-cap letter missing; KJV opens 'And'"
+  },
+  {
+   "op": "fix_start",
+   "ref": "EXO 2:1",
+   "from": "",
+   "to": "I ",
+   "note": "drop-cap letter missing; KJV opens 'And'"
+  },
+  {
+   "op": "fix_start",
+   "ref": "EXO 4:1",
+   "from": "",
+   "to": "I ",
+   "note": "drop-cap letter missing; KJV opens 'And'"
+  },
+  {
+   "op": "fix_start",
+   "ref": "EXO 5:1",
+   "from": "",
+   "to": "I ",
+   "note": "drop-cap letter missing; KJV opens 'And'"
+  },
+  {
+   "op": "fix_start",
+   "ref": "EXO 6:1",
+   "from": "",
+   "to": "I ",
+   "note": "drop-cap letter missing; KJV opens 'Then'"
+  },
+  {
+   "op": "fix_start",
+   "ref": "EXO 7:1",
+   "from": "",
+   "to": "I ",
+   "note": "drop-cap letter missing; KJV opens 'And'"
+  },
+  {
+   "op": "fix_start",
+   "ref": "EXO 8:1",
+   "from": "",
+   "to": "I ",
+   "note": "drop-cap letter missing; KJV opens 'And'"
+  },
+  {
+   "op": "fix_start",
+   "ref": "EXO 34:1",
+   "from": "",
+   "to": "I ",
+   "note": "drop-cap letter missing; KJV opens 'And'"
+  },
+  {
+   "op": "fix_start",
+   "ref": "LEV 4:1",
+   "from": "",
+   "to": "I ",
+   "note": "drop-cap letter missing; KJV opens 'And'"
+  },
+  {
+   "op": "fix_start",
+   "ref": "LEV 6:1",
+   "from": "",
+   "to": "I ",
+   "note": "drop-cap letter missing; KJV opens 'And'"
+  },
+  {
+   "op": "fix_start",
+   "ref": "LEV 8:1",
+   "from": "",
+   "to": "I ",
+   "note": "drop-cap letter missing; KJV opens 'And'"
+  },
+  {
+   "op": "fix_start",
+   "ref": "LEV 9:1",
+   "from": "",
+   "to": "I ",
+   "note": "drop-cap letter missing; KJV opens 'And'"
+  },
+  {
+   "op": "fix_start",
+   "ref": "LEV 11:1",
+   "from": "i ",
+   "to": "I ",
+   "note": "drop-cap 'I' printed lowercase"
+  },
+  {
+   "op": "fix_start",
+   "ref": "LEV 27:1",
+   "from": "i ",
+   "to": "I ",
+   "note": "drop-cap 'I' printed lowercase"
+  },
+  {
+   "op": "fix_start",
+   "ref": "NUM 2:1",
+   "from": "",
+   "to": "I ",
+   "note": "drop-cap letter missing; KJV opens 'And'"
+  },
+  {
+   "op": "fix_start",
+   "ref": "NUM 4:1",
+   "from": "",
+   "to": "I ",
+   "note": "drop-cap letter missing; KJV opens 'And'"
+  },
+  {
+   "op": "fix_start",
+   "ref": "NUM 5:1",
+   "from": "",
+   "to": "I ",
+   "note": "drop-cap letter missing; KJV opens 'And'"
+  },
+  {
+   "op": "fix_start",
+   "ref": "NUM 8:1",
+   "from": "",
+   "to": "I ",
+   "note": "drop-cap letter missing; KJV opens 'And'"
+  },
+  {
+   "op": "fix_start",
+   "ref": "NUM 9:1",
+   "from": "",
+   "to": "I ",
+   "note": "drop-cap letter missing; KJV opens 'And'"
+  },
+  {
+   "op": "fix_start",
+   "ref": "NUM 19:1",
+   "from": "l ",
+   "to": "I ",
+   "note": "drop-cap 'I' misread as 'l'"
+  },
+  {
+   "op": "fix_start",
+   "ref": "DEU 5:1",
+   "from": "",
+   "to": "I ",
+   "note": "drop-cap letter missing; KJV opens 'And'"
+  },
+  {
+   "op": "fix_start",
+   "ref": "JOS 3:1",
+   "from": "",
+   "to": "I ",
+   "note": "drop-cap letter missing; KJV opens 'And'"
+  },
+  {
+   "op": "fix_start",
+   "ref": "JDG 2:1",
+   "from": "",
+   "to": "I ",
+   "note": "drop-cap letter missing; KJV opens 'And'"
+  },
+  {
+   "op": "fix_start",
+   "ref": "JDG 6:1",
+   "from": "",
+   "to": "I ",
+   "note": "drop-cap letter missing; KJV opens 'And'"
+  },
+  {
+   "op": "fix_start",
+   "ref": "JDG 8:1",
+   "from": "",
+   "to": "I ",
+   "note": "drop-cap letter missing; KJV opens 'And'"
+  },
+  {
+   "op": "fix_start",
+   "ref": "JDG 9:1",
+   "from": "",
+   "to": "I ",
+   "note": "drop-cap letter missing; KJV opens 'And'"
+  },
+  {
+   "op": "fix_start",
+   "ref": "JDG 17:1",
+   "from": "i ",
+   "to": "I ",
+   "note": "drop-cap 'I' printed lowercase"
+  },
+  {
+   "op": "fix_start",
+   "ref": "1SA 2:1",
+   "from": "",
+   "to": "I ",
+   "note": "drop-cap letter missing; KJV opens 'And'"
+  },
+  {
+   "op": "fix_start",
+   "ref": "1SA 3:1",
+   "from": "",
+   "to": "I ",
+   "note": "drop-cap letter missing; KJV opens 'And'"
+  },
+  {
+   "op": "fix_start",
+   "ref": "1SA 4:1",
+   "from": "",
+   "to": "I ",
+   "note": "drop-cap letter missing; KJV opens 'And'"
+  },
+  {
+   "op": "fix_start",
+   "ref": "1SA 5:1",
+   "from": "",
+   "to": "I ",
+   "note": "drop-cap letter missing; KJV opens 'And'"
+  },
+  {
+   "op": "fix_start",
+   "ref": "1SA 6:1",
+   "from": "",
+   "to": "I ",
+   "note": "drop-cap letter missing; KJV opens 'And'"
+  },
+  {
+   "op": "fix_start",
+   "ref": "1SA 7:1",
+   "from": "",
+   "to": "I ",
+   "note": "drop-cap letter missing; KJV opens 'And'"
+  },
+  {
+   "op": "fix_start",
+   "ref": "2SA 8:1",
+   "from": "",
+   "to": "I ",
+   "note": "drop-cap letter missing; KJV opens 'And'"
+  },
+  {
+   "op": "fix_start",
+   "ref": "2SA 9:1",
+   "from": "",
+   "to": "I ",
+   "note": "drop-cap letter missing; KJV opens 'And'"
+  },
+  {
+   "op": "fix_start",
+   "ref": "1KI 3:1",
+   "from": "",
+   "to": "I ",
+   "note": "drop-cap letter missing; KJV opens 'And'"
+  },
+  {
+   "op": "fix_start",
+   "ref": "1KI 5:1",
+   "from": "",
+   "to": "I ",
+   "note": "drop-cap letter missing; KJV opens 'And'"
+  },
+  {
+   "op": "fix_start",
+   "ref": "1KI 19:1",
+   "from": "l ",
+   "to": "I ",
+   "note": "drop-cap 'I' misread as 'l'"
+  },
+  {
+   "op": "fix_start",
+   "ref": "2KI 6:1",
+   "from": "",
+   "to": "I ",
+   "note": "drop-cap letter missing; KJV opens 'And'"
+  },
+  {
+   "op": "fix_start",
+   "ref": "2KI 9:1",
+   "from": "",
+   "to": "I ",
+   "note": "drop-cap letter missing; KJV opens 'And'"
+  },
+  {
+   "op": "fix_start",
+   "ref": "2CH 17:1",
+   "from": "i ",
+   "to": "I ",
+   "note": "drop-cap 'I' printed lowercase"
+  },
+  {
+   "op": "fix_start",
+   "ref": "NEH 2:1",
+   "from": "",
+   "to": "I ",
+   "note": "drop-cap letter missing; KJV opens 'And'"
+  },
+  {
+   "op": "fix_start",
+   "ref": "NEH 5:1",
+   "from": "",
+   "to": "I ",
+   "note": "drop-cap letter missing; KJV opens 'And'"
+  },
+  {
+   "op": "fix_start",
+   "ref": "NEH 8:1",
+   "from": "",
+   "to": "I ",
+   "note": "drop-cap letter missing; KJV opens 'And'"
+  },
+  {
+   "op": "fix_start",
+   "ref": "JOB 12:1",
+   "from": "",
+   "to": "I ",
+   "note": "drop-cap letter missing; KJV opens 'And'"
+  },
+  {
+   "op": "fix_start",
+   "ref": "SNG 8:1",
+   "from": "",
+   "to": "O ",
+   "note": "drop-cap letter missing; KJV 'O that thou…'"
+  },
+  {
+   "op": "fix_start",
+   "ref": "JER 2:1",
+   "from": "",
+   "to": "I ",
+   "note": "drop-cap letter missing; KJV opens 'Moreover'"
+  },
+  {
+   "op": "fix_start",
+   "ref": "JON 3:1",
+   "from": "",
+   "to": "I ",
+   "note": "drop-cap letter missing; KJV opens 'And'"
+  },
+  {
+   "op": "fix_start",
+   "ref": "ZEC 3:1",
+   "from": "",
+   "to": "I ",
+   "note": "drop-cap letter missing; KJV opens 'And'"
+  },
+  {
+   "op": "fix_start",
+   "ref": "ZEC 10:1",
+   "from": "l",
+   "to": "I",
+   "note": "drop-cap 'I' misread as 'l' (Ištite)"
+  },
+  {
+   "op": "fix_start",
+   "ref": "MRK 6:1",
+   "from": "",
+   "to": "I ",
+   "note": "drop-cap letter missing; KJV opens 'And'"
+  },
+  {
+   "op": "fix_start",
+   "ref": "MRK 7:1",
+   "from": "",
+   "to": "I ",
+   "note": "drop-cap letter missing; KJV opens 'Then'"
+  },
+  {
+   "op": "fix_start",
+   "ref": "ACT 2:1",
+   "from": "",
+   "to": "A ",
+   "note": "drop-cap letter missing; KJV opens 'And'"
+  },
+  {
+   "op": "fix_start",
+   "ref": "1CO 3:1",
+   "from": "",
+   "to": "I ",
+   "note": "drop-cap letter missing; KJV opens 'And'"
+  },
+  {
+   "op": "fix_start",
+   "ref": "EPH 2:1",
+   "from": "",
+   "to": "I ",
+   "note": "drop-cap letter missing; KJV opens 'And'"
+  },
+  {
+   "op": "fix_start",
+   "ref": "REV 5:1",
+   "from": "",
+   "to": "I ",
+   "note": "drop-cap letter missing; KJV opens 'And'"
+  },
+  {
+   "op": "fix_start",
+   "ref": "REV 6:1",
+   "from": "",
+   "to": "I ",
+   "note": "drop-cap letter missing; KJV opens 'And'"
+  },
+  {
+   "op": "fix_start",
+   "ref": "REV 9:1",
+   "from": "",
+   "to": "I ",
+   "note": "drop-cap letter missing; KJV opens 'And'"
+  },
+  {
+   "op": "fix_start",
+   "ref": "REV 11:1",
+   "from": "i ",
+   "to": "I ",
+   "note": "drop-cap 'I' printed lowercase"
+  },
+  {
+   "op": "fix_start",
+   "ref": "REV 17:1",
+   "from": "",
+   "to": "I ",
+   "note": "drop-cap letter missing; KJV opens 'And'"
+  },
+  {
+   "op": "replace",
+   "ref": "GEN 24:67",
+   "from": "1 ijze on Rebeku",
+   "to": "I uze on Rebeku",
+   "note": "OCR '1 ijze' for 'I uze' (KJV: and took Rebekah)"
+  },
+  {
+   "op": "replace",
+   "ref": "NUM 1:9",
+   "from": "0d Zebulonova",
+   "to": "Od Zebulonova",
+   "note": "OCR '0d' for 'Od'"
+  },
+  {
+   "op": "replace",
+   "ref": "DEU 7:2",
+   "from": "šatri 2 sasvim",
+   "to": "šatri i sasvim",
+   "note": "OCR '2' for 'i' (KJV: smite them, and utterly destroy them)"
+  },
+  {
+   "op": "replace",
+   "ref": "1SA 29:1",
+   "from": "I °kupiše",
+   "to": "I okupiše",
+   "note": "OCR '°' for 'o'"
+  },
+  {
+   "op": "replace",
+   "ref": "2KI 5:15",
+   "from": "sada /nam",
+   "to": "sada znam",
+   "note": "OCR '/' for 'z' (KJV: now I know)"
+  },
+  {
+   "op": "replace",
+   "ref": "2CH 33:20",
+   "from": "pokopaše 11 njegovu",
+   "to": "pokopaše u njegovu",
+   "note": "OCR '11' for 'u'"
+  },
+  {
+   "op": "replace",
+   "ref": "EZR 8:28",
+   "from": "zlato /c dragovoljni",
+   "to": "zlato je dragovoljni",
+   "note": "OCR '/c' for 'je'"
+  },
+  {
+   "op": "replace",
+   "ref": "JOB 27:1",
+   "from": "usAj / poredbom",
+   "to": "usporedbom",
+   "note": "OCR 'usAj / poredbom' for 'usporedbom' (KJV: his parable)"
+  },
+  {
+   "op": "replace",
+   "ref": "JER 16:1",
+   "from": "GOSPODINO1U VA",
+   "to": "GOSPODINOVA",
+   "note": "OCR 'GOSPODINO1U VA' for 'GOSPODINOVA'"
+  },
+  {
+   "op": "replace",
+   "ref": "JER 31:35",
+   "from": "danju 2 odredbe",
+   "to": "danju i odredbe",
+   "note": "OCR '2' for 'i' (KJV: and the ordinances of the moon)"
+  },
+  {
+   "op": "replace",
+   "ref": "JER 36:7",
+   "from": "G0SPQDIN",
+   "to": "GOSPODIN",
+   "note": "OCR 'G0SPQDIN' for 'GOSPODIN'"
+  },
+  {
+   "op": "replace",
+   "ref": "MAT 27:43",
+   "from": "neka ga 011 sada",
+   "to": "neka ga on sada",
+   "note": "OCR '011' for 'on'"
+  },
+  {
+   "op": "replace",
+   "ref": "ACT 1:26",
+   "from": "ždrijeb 11a Matiju",
+   "to": "ždrijeb na Matiju",
+   "note": "OCR '11a' for 'na'"
+  },
+  {
+   "op": "replace",
+   "ref": "LEV 21:12",
+   "from": "/ neka ne izlazi",
+   "to": "Neka ne izlazi",
+   "note": "stray '/' at verse start removed (a leading 'I' may have been lost; KJV: Neither shall he go out)"
+  },
+  {
+   "op": "replace",
+   "ref": "PSA 80:0",
+   "from": "«Ljiljan svjedočanstva*",
+   "to": "“Ljiljan svjedočanstva”",
+   "note": "OCR quote marks '«…*' normalised to '“…”' as in Ps 60"
+  },
+  {
+   "op": "move_to_previous",
+   "ref": "2TH 1:2",
+   "text": "Gospodinu Isusu Kristu:",
+   "join": " i ",
+   "remove": "2 ",
+   "note": "source paragraph '2 Gospodinu Isusu Kristu: 2 Milost…': the first '2' is OCR for 'i' and the words belong to verse 1 (KJV 2Th 1:1 ends 'and the Lord Jesus Christ:')"
+  },
+  {
+   "op": "move_to_title",
+   "ref": "PSA 72:1",
+   "text": "Psalam za Salomona.",
+   "note": "psalm title was printed inside verse 1 (KJV: A Psalm for Solomon)"
+  },
+  {
+   "op": "move_to_title",
+   "ref": "PSA 78:1",
+   "text": "Maskil Asafov.",
+   "note": "psalm title was printed inside verse 1 (KJV: Maschil of Asaph)"
+  },
+  {
+   "op": "replace",
+   "ref": "JER 2:15",
+   "from": "rikai urlali",
+   "to": "rikali i urlali",
+   "note": "a line break lost the syllable 'li' ('rika-' / 'i urlali'); KJV: roared upon him, and yelled"
+  }
+ ]
+}
