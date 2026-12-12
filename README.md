@@ -74,7 +74,7 @@ The source document is an OCR conversion of a printed Bible. The conversion repa
 - **Repairs.** About 650 structural and OCR repairs were made: verses printed inside another verse's paragraph were split out, unnumbered or misnumbered verses were identified, a chapter printed twice (Revelation 2) was de-duplicated, chapter-initial drop-cap letters were restored, line-break hyphens were removed, and some clear OCR misreadings were corrected (`/e` → `je`, a lone `1` → `I`). Each one is listed in `data/qa_report.md`.
 - **Checks.** Every verse's length was compared with its KJV counterpart to catch misplaced verse boundaries. Apart from Philippians 4:10, none falls outside 0.4–2.0× the KJV length. A word-level comparison with the source confirms that no text was dropped other than the duplicate chapter and the OCR artefacts listed in the report.
 - **Word-level OCR errors remain** in the verse text, e.g. words glued together (`daje` for `da je`, `gaje` for `ga je`, `stoje` for `što je`) or misread letters. These are left as in the source because they cannot be fixed reliably without proofreading.
-- Book names follow the source headings (title-cased); the heading `PJESME NAD PESMAMA` is corrected to `Pjesme nad pjesmama`. The raw heading is kept as `name_source` in `books.json`.
+- Book names follow the source headings (title-cased), with two spelling corrections: `PJESME NAD PESMAMA` becomes `Pjesme nad pjesmama` and `FILIBLJANIMA` becomes `Filipljanima`. The raw heading is kept as `name_source` in `books.json`.
 
 ## Regenerating
 

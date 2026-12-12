@@ -56,7 +56,7 @@ BOOKS = [
     ("JUD", "Jude"), ("REV", "Revelation"),
 ]
 # Book-name spelling fixes applied to the cleaned Croatian name (source heading kept as name_source).
-NAME_FIXES = {"Pjesme nad pesmama": "Pjesme nad pjesmama"}
+NAME_FIXES = {"Pjesme nad pesmama": "Pjesme nad pjesmama", "Filibljanima": "Filipljanima"}
 NON_BOOK_HEADINGS = {"NOVI ZAVJET"}
 
 KJV = json.loads((HERE / "kjv_versification.json").read_text())
